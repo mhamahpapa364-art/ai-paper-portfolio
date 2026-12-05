@@ -4,7 +4,7 @@
   "fx_inception": 33.349998474121094,
   "start_capital_thb": 100000,
   "start_capital_usd": 2998.500886817069,
-  "last_run": "2026-11-28",
+  "last_run": "2026-12-05",
   "last_events_processed": "2026-12-04",
   "books": {
     "portfolio": {
@@ -429,7 +429,8 @@
   "api_spend": {
     "2026-09": 0.6681,
     "2026-10": 3.1168,
-    "2026-11": 2.0519
+    "2026-11": 2.0519,
+    "2026-12": 0.4754
   },
   "triggers_seen": [
     "big_move|GOOGL|2026-10-29",
@@ -439,9 +440,9 @@
     "big_move|TSM|2026-11-23"
   ],
   "recent_triggers": [],
-  "api_spend_total": 5.8368,
+  "api_spend_total": 6.3122,
   "pending_orders": null,
-  "last_weekly_ok": "2026-11-28",
+  "last_weekly_ok": "2026-12-05",
   "outcome_refresh": null,
   "themes": {
     "NVDA": "AI semiconductors",
@@ -455,7 +456,7 @@
     "ETN": "AI power infrastructure"
   },
   "valuation_recheck": null,
-  "last_monthly_review": "2026-11-06",
+  "last_monthly_review": "2026-12-04",
   "turnover_log": [
     {
       "date": "2026-11-23",
