@@ -5,10 +5,10 @@
   "start_capital_thb": 100000,
   "start_capital_usd": 2998.500886817069,
   "last_run": "2026-12-05",
-  "last_events_processed": "2026-12-04",
+  "last_events_processed": "2026-12-07",
   "books": {
     "portfolio": {
-      "cash_usd": 443.68501338093165,
+      "cash_usd": 443.91457257912964,
       "holdings": {
         "TSM": {
           "shares": 0.7074248489712842,
@@ -161,10 +161,10 @@
           "cost_thb": 12020.024923476527
         },
         "GOOGL": {
-          "shares": 1.2231004403566832,
-          "cost_usd": 419.7901241543897,
+          "shares": 1.2238952962466805,
+          "cost_usd": 420.01884393673635,
           "opened": "2026-09-24",
-          "cost_thb": 14000.0
+          "cost_thb": 14007.627804392263
         },
         "AMZN": {
           "shares": 1.1993762835980155,
@@ -200,7 +200,7 @@
     }
   },
   "totals": {
-    "dividends_usd": 2.7212,
+    "dividends_usd": 2.9508,
     "fees_usd": 7.9142
   },
   "peak_value_thb": 103287.07,
@@ -433,11 +433,11 @@
     "2026-12": 0.4754
   },
   "triggers_seen": [
-    "big_move|GOOGL|2026-10-29",
     "big_move|TSM|2026-11-05",
-    "big_move|NVDA|2026-11-20",
+    "big_move|TSM|2026-11-23",
+    "big_move|GOOGL|2026-10-29",
     "market_fear|^VIX|2026-11-20",
-    "big_move|TSM|2026-11-23"
+    "big_move|NVDA|2026-11-20"
   ],
   "recent_triggers": [],
   "api_spend_total": 6.3122,
