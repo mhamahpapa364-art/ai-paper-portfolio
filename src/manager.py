@@ -131,11 +131,16 @@ Reply with ONE JSON object only:
 }"""
 
 
+MONTHLY_MAX_ATTEMPTS = 2
+
+
 def monthly_due(state: dict, market_date: str) -> bool:
     if state.get("status") != "live" or not state.get("inception_date"):
         return False
     if (date.fromisoformat(market_date) - date.fromisoformat(state["inception_date"])).days < 21:
         return False
+    if ((state.get("monthly_failures") or {}).get(market_date[:7], 0)) >= MONTHLY_MAX_ATTEMPTS:
+        return False   # failed twice this month: stop paying for retries until next month
     return (state.get("last_monthly_review") or "")[:7] != market_date[:7]
 
 
@@ -155,12 +160,15 @@ def monthly_review(state: dict, cfg: dict, history: list, market_date: str, warn
         "flexible_last_changed": rules.get("flexible_last_changed"),
     }
     text, cost, _ = call_claude(MONTHLY_SYSTEM, json.dumps(ctx, ensure_ascii=False, default=str), cfg, None,
-                                warnings, max_tokens=3000)
+                                warnings, max_tokens=cfg.get("monthly_review_max_tokens", 8000))
     out = parse_json(text)
-    state["last_monthly_review"] = market_date
     if not out:
-        warnings.append("monthly review: AI ตอบไม่ได้")
+        # do NOT mark the month as reviewed: the next weekly run retries (bounded by MONTHLY_MAX_ATTEMPTS)
+        fails = state.setdefault("monthly_failures", {})
+        fails[market_date[:7]] = fails.get(market_date[:7], 0) + 1
+        warnings.append(f"monthly review: AI ตอบไม่ได้ (ครั้งที่ {fails[market_date[:7]]}/{MONTHLY_MAX_ATTEMPTS})")
         return {"cost": cost}
+    state["last_monthly_review"] = market_date
     if out.get("lessons_md"):
         head = "\n" if LESSONS_PATH.exists() else "# บทเรียนของ AI\n\n"
         with open(LESSONS_PATH, "a", encoding="utf-8") as f:
