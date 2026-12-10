@@ -5,7 +5,7 @@
   "start_capital_thb": 100000,
   "start_capital_usd": 2998.500886817069,
   "last_run": "2026-12-05",
-  "last_events_processed": "2026-12-08",
+  "last_events_processed": "2026-12-09",
   "books": {
     "portfolio": {
       "cash_usd": 443.91457257912964,
@@ -433,11 +433,11 @@
     "2026-12": 0.4754
   },
   "triggers_seen": [
-    "big_move|TSM|2026-11-23",
     "big_move|NVDA|2026-11-20",
     "big_move|TSM|2026-11-05",
-    "big_move|GOOGL|2026-10-29",
-    "market_fear|^VIX|2026-11-20"
+    "big_move|TSM|2026-11-23",
+    "market_fear|^VIX|2026-11-20",
+    "big_move|GOOGL|2026-10-29"
   ],
   "recent_triggers": [],
   "api_spend_total": 6.3122,
