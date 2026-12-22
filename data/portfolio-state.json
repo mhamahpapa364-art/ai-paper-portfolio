@@ -5,7 +5,7 @@
   "start_capital_thb": 100000,
   "start_capital_usd": 2998.500886817069,
   "last_run": "2026-12-19",
-  "last_events_processed": "2026-12-18",
+  "last_events_processed": "2026-12-21",
   "books": {
     "portfolio": {
       "cash_usd": 444.5519623680528,
@@ -132,10 +132,10 @@
       "cash_usd": 0.0,
       "holdings": {
         "VOO": {
-          "shares": 4.239935107783861,
-          "cost_usd": 3005.056441061915,
+          "shares": 4.25088895649206,
+          "cost_usd": 3012.4229043181786,
           "opened": "2026-09-24",
-          "cost_thb": 100218.62772406262
+          "cost_thb": 100464.29926241869
         }
       }
     },
@@ -333,11 +333,11 @@
     "2026-12": 1.2884
   },
   "triggers_seen": [
-    "big_move|GOOGL|2026-10-29",
-    "big_move|TSM|2026-11-05",
     "big_move|NVDA|2026-11-20",
-    "market_fear|^VIX|2026-11-20",
-    "big_move|TSM|2026-11-23"
+    "big_move|TSM|2026-11-05",
+    "big_move|TSM|2026-11-23",
+    "big_move|GOOGL|2026-10-29",
+    "market_fear|^VIX|2026-11-20"
   ],
   "recent_triggers": [],
   "api_spend_total": 7.1252,
