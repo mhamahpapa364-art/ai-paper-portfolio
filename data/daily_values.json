@@ -439,5 +439,12 @@
     "portfolio": 94164.97,
     "benchmark": 97054.41,
     "shadow": 92343.41
+  },
+  {
+    "date": "2026-12-23",
+    "fx": 34.02,
+    "portfolio": 94357.36,
+    "benchmark": 97671.69,
+    "shadow": 92858.92
   }
 ]
