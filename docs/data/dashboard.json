@@ -1,577 +1,561 @@
 {
-  "run_date": "2026-12-19",
-  "market_date": "2026-12-18",
+  "run_date": "2026-12-26",
+  "market_date": "2026-12-24",
   "status": "live",
-  "fx": 34.189998626708984,
+  "fx": 34.02000045776367,
   "prices": {
     "AMZN": {
-      "price": 269.6199951171875,
-      "date": "2026-12-21",
+      "price": 274.2099914550781,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0475
+      "chg_1w": 0.057
     },
     "ETN": {
-      "price": 337.0400085449219,
-      "date": "2026-12-21",
+      "price": 335.2799987792969,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0467
+      "chg_1w": 0.0109
     },
     "GOOGL": {
-      "price": 290.1600036621094,
-      "date": "2026-12-21",
+      "price": 292.9100036621094,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0507
+      "chg_1w": 0.0464
     },
     "JPM": {
-      "price": 305.92999267578125,
-      "date": "2026-12-21",
+      "price": 311.5,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0044
+      "chg_1w": 0.0352
     },
     "LLY": {
-      "price": 1314.469970703125,
-      "date": "2026-12-21",
+      "price": 1349.81005859375,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": -0.0435
+      "chg_1w": 0.0187
     },
     "MA": {
-      "price": 658.989990234375,
-      "date": "2026-12-21",
+      "price": 685.489990234375,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": -0.0099
+      "chg_1w": 0.0615
     },
     "MSFT": {
-      "price": 458.760009765625,
-      "date": "2026-12-21",
+      "price": 466.6300048828125,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0278
+      "chg_1w": 0.0625
     },
     "NVDA": {
-      "price": 141.22000122070312,
-      "date": "2026-12-18",
+      "price": 141.8300018310547,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.1073
+      "chg_1w": 0.0295
     },
     "TSM": {
-      "price": 358.0400085449219,
-      "date": "2026-12-21",
+      "price": 348.1099853515625,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0728
+      "chg_1w": -0.0251
     },
     "VOO": {
-      "price": 672.5,
-      "date": "2026-12-21",
+      "price": 680.6799926757812,
+      "date": "2026-12-24",
       "source": "yfinance",
-      "chg_1w": 0.0343
+      "chg_1w": 0.0299
     },
     "USDTHB=X": {
-      "price": 34.189998626708984,
-      "date": "2026-12-19",
+      "price": 34.02000045776367,
+      "date": "2026-12-26",
       "source": "yfinance",
-      "chg_1w": 0.0081
+      "chg_1w": -0.0003
     }
   },
   "performance": {
-    "fx": 34.189998626708984,
+    "fx": 34.02000045776367,
     "portfolio": {
-      "value_usd": 2735.92,
-      "value_thb": 93541.25
+      "value_usd": 2795.23,
+      "value_thb": 95093.73
     },
     "benchmark": {
-      "value_usd": 2843.72,
-      "value_thb": 97226.94
+      "value_usd": 2893.5,
+      "value_thb": 98436.7
     },
     "shadow": {
-      "value_usd": 2694.32,
-      "value_thb": 92118.73
+      "value_usd": 2751.68,
+      "value_thb": 93612.31
     },
     "returns": {
-      "portfolio_thb": -0.06458752489940134,
-      "portfolio_usd": -0.08756929305903205,
-      "fx_effect": 0.02518741202461272,
-      "benchmark_thb": -0.027730622742169753,
-      "shadow_thb": -0.07881269455821738,
-      "vs_benchmark": -0.036856902157231586,
-      "vs_shadow": 0.01422516965881604
+      "portfolio_thb": -0.0490627072105988,
+      "portfolio_usd": -0.0677908043274581,
+      "fx_effect": 0.02009001542121469,
+      "benchmark_thb": -0.015632966059881293,
+      "shadow_thb": -0.06387685221144235,
+      "vs_benchmark": -0.03342974115071751,
+      "vs_shadow": 0.014814145000843548
     },
-    "drawdown_from_peak": -0.09435663147381379,
+    "drawdown_from_peak": -0.07932590207080137,
     "max_drawdown": -0.14246642876015359
   },
   "events": [],
   "regime": {
     "signals": {
-      "market_vs_200dma": -0.0088,
+      "market_vs_200dma": 0.0044,
       "sma50_above_sma200": true,
-      "market_4w": 0.019285424618276314,
-      "vix": 17.39,
-      "us10y": 4.979,
-      "us10y_4w_change_pts": -0.073,
+      "market_4w": 0.03310212594324402,
+      "vix": 14.82,
+      "us10y": 5.028,
+      "us10y_4w_change_pts": 0.18,
       "defensives_leading": false
     },
-    "score": 1,
-    "label": "neutral",
+    "score": 3,
+    "label": "risk-on",
     "notes": [],
     "sectors_4w": [
       {
         "etf": "XLC",
         "name": "Communication",
-        "ret_4w": 0.1093
+        "ret_4w": 0.12
       },
       {
         "etf": "XLK",
         "name": "Technology",
-        "ret_4w": 0.0472
-      },
-      {
-        "etf": "XLRE",
-        "name": "Real Estate",
-        "ret_4w": 0.0331
+        "ret_4w": 0.0756
       },
       {
         "etf": "XLI",
         "name": "Industrials",
-        "ret_4w": 0.0286
+        "ret_4w": 0.0412
       },
       {
-        "etf": "XLY",
-        "name": "Consumer Disc.",
-        "ret_4w": 0.0154
-      },
-      {
-        "etf": "XLV",
-        "name": "Health Care",
-        "ret_4w": 0.0033
-      },
-      {
-        "etf": "XLU",
-        "name": "Utilities",
-        "ret_4w": -0.0009
-      },
-      {
-        "etf": "XLP",
-        "name": "Consumer Staples",
-        "ret_4w": -0.008
-      },
-      {
-        "etf": "XLB",
-        "name": "Materials",
-        "ret_4w": -0.0093
-      },
-      {
-        "etf": "XLF",
-        "name": "Financials",
-        "ret_4w": -0.0121
+        "etf": "XLRE",
+        "name": "Real Estate",
+        "ret_4w": 0.0299
       },
       {
         "etf": "XLE",
         "name": "Energy",
-        "ret_4w": -0.0138
+        "ret_4w": 0.0194
+      },
+      {
+        "etf": "XLY",
+        "name": "Consumer Disc.",
+        "ret_4w": 0.0129
+      },
+      {
+        "etf": "XLU",
+        "name": "Utilities",
+        "ret_4w": 0.0018
+      },
+      {
+        "etf": "XLF",
+        "name": "Financials",
+        "ret_4w": -0.0073
+      },
+      {
+        "etf": "XLV",
+        "name": "Health Care",
+        "ret_4w": -0.012
+      },
+      {
+        "etf": "XLB",
+        "name": "Materials",
+        "ret_4w": -0.0289
+      },
+      {
+        "etf": "XLP",
+        "name": "Consumer Staples",
+        "ret_4w": -0.0356
       }
     ]
   },
   "news": {
     "AMZN": [
       {
-        "headline": "3 Monster Stocks to Hold for the Next 20 Years",
-        "summary": "Amazon, MercadoLibre, and Shopify are laying the groundwork for businesses that could look very different by 2046.",
+        "headline": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+        "summary": "Amazon’s sudden push into online car shopping is not just about selling vehicles. It turns its massive traffic into a magnet for ad dollars and shopper data. That shift in attention can redirect marketing budgets toward platforms that sit closest to the checkout button, and away from older channels. This article breaks down three stocks exposed to that Amazon Autos story, and why that matters for ",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=7584ca10103958d5ffc23a96251bfb0b353fc3071859d648344ac8f0d6f1f9ea",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=c2dec3e9fd674e87036a88a2b0f847d666e95c543ce998e25917601165e54f52",
+        "date": "2026-12-26"
       },
       {
-        "headline": "Own Amazon? Its Anthropic Profit Isn't Cash",
-        "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+        "headline": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+        "summary": "Amazon.com (NasdaqGS: AMZN) has cancelled the planned release of Artificial, a US$45 million biopic on OpenAI CEO Sam Altman. The film was in development for Amazon's Prime Video unit and had been expected to anchor a new slate of AI themed originals. The decision comes as OpenAI increases its use of Amazon Web Services for cloud infrastructure under an expanded commercial agreement. The cancellat",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=cacee7dd2cc25ff47166dc8cbbb59d197b4727adbec26e6fbe02c244f61854af",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=75af2de7f37ef699d86894b8dec35cc364f6551257831fd4fbbfc861e69b2a25",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
-        "summary": "Amazon.com Inc. is turning to Zipline to handle some deliveries, the first time the company has tapped a rival drone builder to help ship packages by air.",
+        "headline": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+        "summary": "A great holiday shopping season may do surprisingly little to change the investment case for the e-commerce giant.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=4adf854d6fb365b00d8c728e13c5dc437635238ff15fb6e30a0b732ffb5bda3a",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=e1386d1eeb9c71448e57d195d39a98779007bf9752e021c228cdba0cbcc4f552",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of \"A 'Grocery' Christmas Carol\"",
-        "summary": "New epilogue examines the accelerating pressures on America’s supermarket grocers since the Kroger-Albertsons merger was blocked Scott Moses Partner and Head of Grocery, Pharmacy & Restaurants at Solomon Partners QR Code Scan to View the Book on Amazon NEW YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Scott Moses, a Partner and Head of Grocery, Pharmacy & Restaurants at Solomon Partners, a leading inves",
+        "headline": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+        "summary": "Both tech giants are expanding their AI businesses, but one has a big lead in AI models.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=982fc16f4ad1575cfc420e2c7567b8b7b53f6029eaa8e71ab41ebf1ab40e13b5",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=6d336ddff08fec7a0bba964446678494b59ab06cf085c4821621fe5db1856fb0",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act",
-        "summary": "Amazon Faces Delivery Disruption as New York City Moves to Tighten Warehouse Rules",
+        "headline": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+        "summary": "An IBT analysis of Amazon, Alphabet, Microsoft and Meta examines whether record infrastructure investments are translating into sustainable business returns.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=cd8dc0bf1ba6e7be0537d641e37633fce7e561b60ff057990acf2c598aff3ef2",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=b79dc1a621e7df9bd60c308baf7a4cfd4006e443a6221dc4f32f1ce31433e3fb",
+        "date": "2026-12-25"
       }
     ],
     "ETN": [
       {
-        "headline": "Rack-Mount Power Distribution Unit Market Global Forecast 2026-2032: AI Workloads and Higher Rack Densities Drive Shift to Intelligent PDUs, Profiling Eaton, Schneider Electric, Vertiv & 22 Other Key Players",
-        "summary": "Data center, telecom and enterprise operators want outlet-level monitoring, environmental sensing and redundant power paths as AI computing raises rack power density and cooling demands.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Rack-Mount Power Distribution Unit Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. This market research report examines the evolvi",
+        "headline": "Own EVTR At A Loss? Weigh Selling Before January",
+        "summary": "The Eaton Vance Total Return Bond ETF (EVTR) closed at $48.59 on December 23, just above its lowest close of the past year, set on October 5. In a taxable account, unlike an IRA, that fall can cut your tax bill if you sell before the year ends. It works only on shares worth less today than you paid, including any bought at the end of 2024 or 2025.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=25d1e061345d8569d0ca9ac8756814ac13f7760d994625bc4778efd235e650f2",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=f07f87b6a42f378c922d5308e0ff7a6e22bd399ab7b7546618a2fd41652cb73d",
+        "date": "2026-12-24"
       },
       {
-        "headline": "Eaton Stock Jumps As Chip Stocks Rally",
-        "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+        "headline": "Here's How Much a $1000 Investment in Eaton Made 10 Years Ago Would Be Worth Today",
+        "summary": "Why investing for the long run, especially if you buy certain popular stocks, could reap huge rewards.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=a8e357733f539c6f0dcaad540d7565b9ade9598e8d5740cdcece6f8490ddba6d",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=9fe60440350e15968192ed80202d2c365ba3f2fdf673e2f99966cad51bb5e41f",
+        "date": "2026-12-24"
       },
       {
-        "headline": "What Could Go Wrong At Eaton From Here?",
-        "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+        "headline": "Should You Buy And Hold Eaton For Three Years?",
+        "summary": "Eaton, which makes electrical equipment such as transformers, switchgear and circuit breakers, has lost about a quarter of its value over the past three months, counting dividends. That includes the sharp drop in early November, and it leaves the shares at about $329 as of Tuesday's close. If you buy or keep them at that price, how much could three years of holding make you, and what would have to",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=55696eb255abacba2609abe0e6b7514a8fc5b9a2f67e8dca3607348c90b52c13",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=15737584481c48af0c24212bd6e63f8ca9a49a8e9d20996431c6cf405bed62d0",
+        "date": "2026-12-23"
       },
       {
-        "headline": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend?",
-        "summary": "Eaton's revenue rose in six of seven quarters sequentially, and the article looks at which of the two industrial names has the steadier recent sales record.",
+        "headline": "Eaton Corporation plc (ETN) Is Positioned to Benefit From Rising AI Data Center Power Demand",
+        "summary": "Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its “U.S. Large Cap Growth Strategy”. A copy of the letter can be downloaded here. The strategy returned 5.9% gross and 5.7% net in the third quarter of 2026, outperforming the Russell 1000 Growth Index’s 0.9% gain and the S&P 500 […]",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=e22d2016975ffec8bef0fe46e8044eb3dc2b1d49c355624d82b58af257bc55c3",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=7ddd6f3df46db3de71ef61d195764f3b84f2247c23915e6607e0a224b4064250",
+        "date": "2026-12-23"
       },
       {
-        "headline": "GE Vernova Rises 5%, Eaton Up 5% as Anthropic Seeks $17 Billion Loan for Nvidia Chips",
-        "summary": "Key TakeawaysGE Vernova rose 5% after Bloomberg reported that Anthropic is in talks to borrow about $17 billion for Nvidia chips, and Eaton, Vertiv, Quanta Services and Innio rose too. The report eases the AI-financing worry behind December’s slide, and GE Vernova’s orders kept growing despite two downgrades.",
+        "headline": "Battery Monitoring Solutions Market Forecast to Grow from $11.22 Billion (2026) to $20.65 Billion by 2031, Profiling Vertiv, Eaton, EnerSys & 22 Other Key Players",
+        "summary": "Data center backup power, lithium-ion energy storage and telecom infrastructure are driving demand for predictive, remote battery monitoring, with Asia Pacific expected to hold the largest share in 2031.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Battery Monitoring Solutions Market: Global Forecast to 2031\" has been added to ResearchAndMarkets.com's offering. The battery monitoring solutions market",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=77edc3864c6e411e99864c5358d81d64569c2766fbcb164551fd46e116484112",
-        "date": "2026-12-17"
+        "url": "https://finnhub.io/api/news?id=c2b409b2e37e4fb947789995a4e48c7f55068cd1531ed6b356d95e810f8658a0",
+        "date": "2026-12-23"
       }
     ],
     "GOOGL": [
       {
-        "headline": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-        "summary": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged safety oversights and limited transparency around powerful AI systems. State attorneys general are asking courts to require independent assessments before companies roll out next generat",
+        "headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+        "summary": "The Google parent's growing share count could make a surprisingly big difference to investors.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=7d281ff4711a621ada5a8614b2517a22e7ebf6e3448ccaf21a965f55823aa045",
+        "date": "2026-12-26"
       },
       {
-        "headline": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
-        "summary": "AI-powered smart glasses, AR remote assistance and exoskeletons are moving from pilots to scaled deployments in manufacturing, logistics and field service, with North America the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"B2B Enterprise and Industrial Wearables Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's ",
+        "headline": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+        "summary": "Alphabet (NasdaqGS:GOOGL) unit Waymo faces a proposed US$2.5 million fine from California regulators over unaccompanied minors in its robotaxis. State officials allege Waymo allowed children to ride without adult supervision in autonomous vehicles, contrary to current California rules. Waymo has indicated it plans to contest the proposed penalty and participate in upcoming rulemaking on autonomous",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=cce43c0a397be884bf0dab144d96d9a4260577c067e21c044551d570224503fc",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a",
+        "date": "2026-12-26"
       },
       {
-        "headline": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
-        "summary": "Cloud adoption, AI workloads and demand for low-latency, event-driven analytics are driving investment in managed stream processing, highlighted by IBM's $11 billion acquisition of Confluent.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Streaming Data Processing System Software Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Streaming Data Processing System Software Ma",
+        "headline": "Spotify and YouTube have a Jan. 1 problem",
+        "summary": "A new California law bans streaming ads that play louder than the show around them. It does not say who will check.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=ef5ca8321480a69e733f1f6abf1c959f6c1fde0f1ded482888ec4cca79bbcb24",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=a1f66d6b94cc37ddc5d4da91c6640270a503146a4b8cc94dd0c25fa173936abf",
+        "date": "2026-12-26"
       },
       {
-        "headline": "Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at ₹1,024 a Month on an 11-Month Plan",
-        "summary": "TV on rent in Bangalore, costed four ways for a professional on an 11-month posting in Whitefield, Electronic City, Bellandur, Marathahalli or Koramangala: Rentomojo's 43-inch smart LED TV at ₹1,024 a month on an 11-month plan and ₹979 on a 36-month plan, against 43-inch Full HD smart TVs listed at about ₹19,000 to ₹26,000, the same purchase spread over 12 instalments, and a used set, with 24-inch",
+        "headline": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
+        "summary": "TV on rent in Mumbai and smart TV rental in Mumbai across nine in-stock models from 32 to 55 inches, LED, smart LED, Google TV and Samsung sets, with what each costs on the 36-month plan, which size fits a studio in Andheri, a 1BHK in Malad or a 2BHK in Powai, Thane or Navi Mumbai, and how free installation, a one-month deposit, 72-hour repairs, screen upgrades and free relocation work. LED TV - 3",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=52e5b1e46aa34730d430673a530e1240ec0928a14735b3d06495423046b3b7b4",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=c27ae63594e6c86539570c358cf2ec199ba3faf06f355aa4159490b54125c5eb",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-        "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+        "headline": "Michael Burry is buying a chip supplier to Google",
+        "summary": "Burry’s latest buy works behind the scenes for some of tech’s biggest spenders. He thinks the market is missing where its sales are headed.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=490c35ae3eb9ced7dbb5e32b51b9cf92e9bfe4bfcf5ae3107b2e86ebf897b6ed",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=4b6197a265dab3fae4287f775eb9a2a4790052a1bbf386656f98a297342a1918",
+        "date": "2026-12-25"
       }
     ],
     "JPM": [
       {
-        "headline": "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
-        "summary": "NEW YORK, December 18, 2026--As previously announced, JPMorgan Chase & Co. (NYSE: JPM) (\"JPMorganChase\" or the \"Firm\") will host a conference call to review fourth-quarter and full-year 2026 financial results on Thursday, January 14, 2027 at 8:30 a.m. (ET). The results are scheduled to be released at approximately 7:00 a.m. (ET). The live audio webcast and presentation slides will be available on ",
+        "headline": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+        "summary": "JPMorgan Chase (NYSE:JPM) is extending its Kinexys blockchain platform to banks in Japan for cross-border transfers. The rollout lets participating Japanese banks offer 24/7 blockchain-based payment services to their corporate clients. Kinexys expansion into Japan broadens JPMorgan's blockchain infrastructure reach beyond its direct customer base. The Kinexys move into Japanese banks matters, but ",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=7aba117dc6d62286faa8a079009a701d4dd0fe4debf276763f6aac85e2065773",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=07b6f1c13fd66570e365fcb852682e19be5c38691682c7fe54e58bb9b9b9a96e",
+        "date": "2026-12-25"
       },
       {
-        "headline": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
-        "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
+        "headline": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
+        "summary": "JPMorgan backs Palantir for 2027 while Burry reportedly shorts it again, but fast growth and a strong balance sheet make me lean toward buying in small amounts.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=a365c068082c2a5acf4f3ffbc0faa2cf4c78e0d9cd1ad0fa503d3e56f8f89c2f",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=d84899c02d6323f2f96dadc3161a755da1e92eacdcef099c7d7b8f98f94410f9",
+        "date": "2026-12-24"
       },
       {
-        "headline": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend",
-        "summary": "JPMorgan currently pays a 2.2% dividend and we can increase that yield by trading a long-term covered call strategy.",
+        "headline": "3 Stocks That Deserve a Spot on Wall Street’s Nice List",
+        "summary": "Costco, JPMorgan Chase, and Caterpillar enter 2027 with strong earnings growth, solid backlogs, and member or client gains, positioning them as attractive investment candidates despite mixed 2026 share performance.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=fdb3e24c62b334fc6b34e4ae55ad88c9541160b463bdfa0fe5f94d65d829ff79",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=bc3609c6dcbd19d258c26c00cbce035120af806188d802fdfe02926259ee2ca6",
+        "date": "2026-12-24"
       },
       {
-        "headline": "JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
-        "summary": "JPMorgan Chase (NYSE: $JPM), the largest U.S. bank, is warning investors that sentiment towards Bitcoin (CRYPTO: $B...",
+        "headline": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
+        "summary": "Here’s why J.P. Morgan is bullish on Texas Instruments and the analog chip market heading into 2027.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=66eec232ac74aacef3e5cbe89c0ef6b6cc026cd344a2e81e80fbeb91fcea9267",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=08c7067aa19700aa94f55e2763e0e31cddba6536747e7b8c5d224752fd9488dc",
+        "date": "2026-12-24"
       },
       {
-        "headline": "AI Is Raising Fears Over The Encryption Protecting Bank Accounts. JPMorgan's Dimon Says It's Coming Soon.",
-        "summary": "Dimon is pushing JPMorgan to adopt new cryptographic protections years ahead of the banking industry's earlier timelines.",
+        "headline": "Should JPMorgan BetaBuilders U.S. Small Cap Equity ETF (BBSC) Be on Your Investing Radar?",
+        "summary": "Style Box ETF report for BBSC",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=423aa5b9fd2507b1681f96b5542db465d6931a381c4cc27ebd670367d8fa0cb7",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=30937203673f26ff1d981085e7ef994bff695d9042c3be189e04a8cb49765e83",
+        "date": "2026-12-24"
       }
     ],
     "LLY": [
       {
-        "headline": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-        "summary": "Quick Read Eli Lilly is being compared to Nvidia as one wealth manager sees its weight-loss drug opportunity as still in the early innings, despite the company’s massive valuation. Morgan Stanley raised its price target on Lilly to $1,795, implying...",
-        "source": "Yahoo",
-        "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=1665c31641a987b2b96a90cabc8d1e399bd01a669362cd8ddbd9b74e47c4a51a",
-        "date": "2026-12-18"
+        "headline": "Barclays’ Emily Field sees oncology, GLP-1 and M&A driving pharma in 2027",
+        "summary": "Emily Field, Head of US Biopharma Research, Barclays, discusses cancer vaccines, GLP-1 competition, oncology breakthroughs, patent expirations, Merck and Lilly's drug pipelines and M&A prospects.",
+        "source": "CNBC",
+        "tier": "major",
+        "url": "https://finnhub.io/api/news?id=9c7eed6c965346f80cd7dcbcab9ea2a707716f648e99d6c7f65ed41ebe538070",
+        "date": "2026-12-23"
       },
       {
-        "headline": "Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.",
-        "summary": "Eli Lilly and Johnson & Johnson are touting advances in artificial intelligence, but the technology has yet to prove it can bring better drugs to market faster.",
-        "source": "Yahoo",
-        "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=2d59760db8c415f008b8051842a9c55b04b1b39ed60625f4c9e9620f77a93ec1",
-        "date": "2026-12-18"
+        "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+        "source": "CNBC",
+        "tier": "major",
+        "url": "https://finnhub.io/api/news?id=3de388f353517c3730391e6e53c02d74caececf7599a3f9d625dd571649c50ad",
+        "date": "2026-12-22"
       },
       {
-        "headline": "Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap",
-        "summary": "Eli Lilly (LLY) has moved deeper into AI driven research, with Edison Scientific set to build custom scientific agents for the drugmaker’s discovery work across molecule design and early stage development tasks. The recent AI tie up drops into a mixed near term trading picture for Eli Lilly, with the share price easing 3.3% over the past week and 6.4% over the past month, even as the 90 day share ",
+        "headline": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+        "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=ff39fbb499802c1e4da0c3da4742113a8518dad1e4eb95de9e2c896355f689d0",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=a9e7a573969dcbb19105d0e85395aeceffe87d9b51952be036a12e2a247c79c6",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front",
-        "summary": "The FDA cleared Novo's semaglutide-cagrilintide combination, the first GLP-1 and amylin pairing, setting up a fresh challenger to Zepbound.",
+        "headline": "What Eli Lilly (LLY) Bulls Got Right",
+        "summary": "Foundayo approvals, blockbuster GLP-1 sales and a string of high profile trials kept Eli Lilly in headlines this year, yet the shareholder payoff looks more modest at first glance. Holding Eli Lilly over the past year would have returned 26.1%, including dividends. If you had been weighing the bullish and bearish analyst cases back in December 2025, what do this outcome and the pricing power and c",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=c43a1cc8d4605924cc2ccf5c69a1d06f83755b0e2d84dd6216cd54033c1d5461",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=d8372df1e05f57fdda530ee5bd2fbbefaa22b50b34cccb72b26dbeba05e2c17e",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Novo Nordisk Gets a Second Shot at Lilly",
-        "summary": "Novo Nordisk shares jumped 3.4% after US regulators approved its next-generation obesity drug Glemway, giving the Danish drugmaker a badly needed new weapon against Eli Lilly.",
+        "headline": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
+        "summary": "Eli Lilly (LLY) concluded the recent trading session at $1, signifying a +1.55% move from its prior day's close.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=731d2ecdaa14ccfb2d1020be9177d521744afa71fc7dbae7255c2b0d8d104806",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=4338d9540bcbd8a7d8f2147bdf5f1fbd086cedf3a68c8369723f052a223201fd",
+        "date": "2026-12-24"
       }
     ],
     "MA": [
       {
-        "headline": "Mastercard (MA) Stock Looks Undervalued On Its 87% Five Year Run",
-        "summary": "Mastercard has delivered strong long term share gains, yet with the stock now reflecting years of optimism, the live question is whether the price still lines up with the returns it earns on its capital. Over the past 5 years, Mastercard has returned 87.1%, which puts real weight on whether those share gains are properly backed by the returns the business earns on each dollar it reinvests. Recent ",
+        "headline": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
+        "summary": "Key TakeawaysA $12 billion fund had 22% of its US stock holdings in Mastercard at Sept. 30, making it the fund’s biggest holding by far.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=b8aea91b8e7b86ebab8e724d02d7ad0f5e2655fdbd9e79284fa741b6342487a4",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=f2186635b8864c3ce4ff9d26e59670ac088940af8f67a0447c48d34ffa2f5452",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Why Guggenheim Started Mastercard (MA) at Buy",
-        "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Mastercard Incorporated (NYSE:MA) ranked 9th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm […]",
+        "headline": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+        "summary": "Two payment giants are outrunning the market by the widest margin in over a decade, yet one of them carries hidden pressures that could slow its next chapter. Which record-setting stock still deserves your money?",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=ae6a5d0c2d8a09713560778f8253779bf42fb4c1d88ec44e72311d9c31acbf65",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=667d6128f0c456f187bb75dfee995e4342bdbc6cea75472677ddd0560255c455",
+        "date": "2026-12-25"
       },
       {
-        "headline": "American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?",
-        "summary": "Amex lends to its cardholders while Mastercard earns fees without taking on credit risk, and their valuations sit far apart.",
+        "headline": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing",
+        "summary": "MasterCard (MA) concluded the recent trading session at $685.49, signifying a +1.8% move from its prior day's close.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=ef0091e09e7b02c08255e06a98f8cbb5e3fc736ba30d9f77fae5ad0a9e3f66a9",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=01610da0f575416f35444a7662fe7362fdbfd17033f4831c28e3189e27329dff",
+        "date": "2026-12-24"
       },
       {
-        "headline": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
-        "summary": "Coinbase's revenue peaked in the quarter ended Dec. 31, 2024, while Mastercard's revenue has moved higher more often in recent quarters.",
-        "source": "Yahoo",
+        "headline": "What's Going On With Mastercard Stock On Thursday?",
+        "summary": "Mastercard SpendingPulse data showed U.S. holiday retail sales increased 5.7% year over year from Nov. 1 through Dec. 20.",
+        "source": "Benzinga",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=75fcdca70cec724781d0f3098dff563d0d5da00dd4e68d63773ae9440126988f",
-        "date": "2026-12-17"
+        "url": "https://finnhub.io/api/news?id=c993f006b38240220e6e7649e1d9956f21b7b74b306fd88e3236912ec82327d1",
+        "date": "2026-12-24"
       },
       {
-        "headline": "Mastercard Is 22% of Bilionaire Chuck Akre’s $4.4 Billion Portfolio After a 12% Trim",
-        "summary": "Chuck Akre sold some of his firm's biggest winner while other big investors piled in. The filing stays silent on why, but Mastercard's numbers and the size of the bet offer some clues worth weighing before your next portfolio check.",
+        "headline": "Why lower-income shoppers are driving holiday spending",
+        "summary": "New data from Mastercard (MA) and Visa (V) suggest consumers are opening their wallets this holiday season, with in-store and online retail sales climbing 5.7% and 5%, respectively. \"The 8:30\" hosts, Jake Conley, Julie Hyman, and Pras Subramanian, break down the latest spending data and explore why spending growth among lower-income consumers appears to be outpacing that of higher earners.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=5e8215567d22d3ab5add02f2881337ef5cc2bcacdbf606c14ae9af499718c507",
-        "date": "2026-12-17"
+        "url": "https://finnhub.io/api/news?id=3ca32e1730d5b9531ac4664a37798dede1b94ac2683a68c52e7fe36aeb04db12",
+        "date": "2026-12-23"
       }
     ],
     "MSFT": [
       {
-        "headline": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-        "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
+        "headline": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+        "summary": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch’s Ally.Cockpit assistant, tying in-car functions directly to the tech group’s cloud and productivity tools. The collaboration links Microsoft’s generative AI and data platforms with Bosch’s cockpit computing, infotainment and driv",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=f4f67480bac3d5396d7691f31063d94258f54dceabca19ade0e3df919805e596",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=0edfffdf21d90f4a2d0311bf54ee1d8dcdb1d43804af4992a16dad169e1cc488",
+        "date": "2026-12-25"
       },
       {
-        "headline": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
-        "summary": "AI-powered smart glasses, AR remote assistance and exoskeletons are moving from pilots to scaled deployments in manufacturing, logistics and field service, with North America the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"B2B Enterprise and Industrial Wearables Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's ",
+        "headline": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+        "summary": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=cce43c0a397be884bf0dab144d96d9a4260577c067e21c044551d570224503fc",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=9595467d4ab56b3a530f2ae1f209d46196adc07720c11b1a866ed727e67e3800",
+        "date": "2026-12-25"
       },
       {
-        "headline": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
-        "summary": "Hybrid work, online education, telehealth and creator livestreaming are lifting demand for webcams with automatic framing, speaker tracking and low-light enhancement, alongside stronger privacy controls.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"4K UHD AI-Powered Webcam Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. This market research report examines the",
+        "headline": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+        "summary": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:NASDAQ) and CrowdStrike (CRWD:NASDAQ) collect that tax as their whole business.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=c27c27bc47d9a651617e2715acc7abddd908d13df604d989bff192fd2003d79d",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=0735112c6a1aed3b6616da68a9bc9192359f106742e4c14dd1aae30b69df6b3c",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Mobile Security Software Market Forecast to Grow from $12.70 Billion (2025) to $44.37 Billion by 2034, Profiling Microsoft, Palo Alto Networks, CrowdStrike & 7 Other Key Players",
-        "summary": "Rising smartphone use, BYOD policies, mobile banking and AI-driven phishing and scam threats are driving demand for mobile threat defense, with Asia Pacific emerging as a key growth market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Mobile Security Software Market Size and Forecast (2021 - 2034), Global and Regional Share, Trend, and Growth Opportunity Analysis\" has been added to ResearchAndMarkets",
+        "headline": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
+        "summary": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDAQ), since OpenAI already trails Anthropic (ANT:NASDAQ) and made up about 45% of Microsoft’s commercial backlog at the end of 2025.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=f8ffbdb3d1ef752ab0fcc22aa55a71df9697b15ee53f92d8544f70f069c2a5e1",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=048b56cef2e4586f389ff4b0b1fa02c3581f3e73025168f4d3402b118c7e8d1d",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
-        "summary": "Cloud adoption, AI workloads and demand for low-latency, event-driven analytics are driving investment in managed stream processing, highlighted by IBM's $11 billion acquisition of Confluent.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Streaming Data Processing System Software Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Streaming Data Processing System Software Ma",
+        "headline": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+        "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=ef5ca8321480a69e733f1f6abf1c959f6c1fde0f1ded482888ec4cca79bbcb24",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=aaa0c4b811b0f94981a5a40d70edad8e7d80181029d5cd7d64ef4ac50d774a10",
+        "date": "2026-12-25"
       }
     ],
     "NVDA": [
       {
-        "headline": "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results.",
-        "summary": "Nvidia could see some big customers slow their spending next year.",
+        "headline": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+        "summary": "The retail giant could grow its earnings at a healthy clip for years and still deliver disappointing returns for investors.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=b225a4a91ccfebd7e0fb1549709cca5baa9e159259ea7d40a6fd48fdbbc58344",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=b02251761741efbb464c47d4f816b0ee1c3d66b0b0fc50a3db11b57e74e6f34b",
+        "date": "2026-12-26"
       },
       {
-        "headline": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
-        "summary": "Quick Read Elon Musk publicly rejected a Reuters report that SpaceX was working with Broadcom to develop a custom AI chip, responding simply: \"Not true.\" Reuters had reported that the potential chip could reduce SpaceX’s reliance on Nvidia, with manufacturing...",
+        "headline": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+        "summary": "Raymond James’ Simon Leopold has the Street’s highest price target on Nvidia. His record on the stock tells a more complicated story.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=a812cd07503414dc92950caf1a2b215649a13109ecc954fbcd4639ff7edc2020",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=75b1b27a229d497b21a52323abe4696b9780d95b639563aba9c861532b301338",
+        "date": "2026-12-26"
       },
       {
-        "headline": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-        "summary": "Tesla investors are still looking for a clear answer.",
+        "headline": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+        "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=c90b8035b128b964d6d9dae7046c6e428c90013f38adab1a9c087ad1b5a69812",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=26120c41ee122ff708d63a6e65802a303767b440f772edd658f1e0b9c3b1a301",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Rapid7 (RPD) AI Security Push Puts Its Valuation Story Back In Focus",
-        "summary": "Rapid7’s AI Security Collaboration With NVIDIA Rapid7 (RPD) is drawing fresh attention after announcing a collaboration with NVIDIA that plugs AI security testing directly into the Metasploit Framework through NVIDIA’s open source garak vulnerability scanner. Rapid7’s announcement has landed on a strong upswing, with a 1-day share price return of 7.39% and a 30-day share price return of 32.59% lif",
+        "headline": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+        "summary": "Nvidia stock is about 40% off its high.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=842a9ea128a29712c7da3e4a5315cd344e6112761cbcf646191c8015e7b87db9",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=f2f287c487c04d08b89c88d9ce9293470e20c3b7ae11480403de77c3a64a585c",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
-        "summary": "Nvidia can make investors significantly richer by the end of the decade, driven by impressive catalysts that can supercharge its growth.",
+        "headline": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+        "summary": "AI infrastructure went from storyline to shopping list when reports suggested SpaceX may look to buy about US$250 billion of Nvidia chips in 2027, and that kind of headline can reset expectations around how large this buildout could be. Investors do not want to be flat footed if demand for processing power keeps stretching higher. This article walks through three large cap semiconductor stocks exp",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=9ff0e115f662841d8787ae2ea4b7272f4769bd079667d7d534af0681654f0e7c",
-        "date": "2026-12-19"
+        "url": "https://finnhub.io/api/news?id=2bc7668e020799fa730db7f172efcf84d0f53117a16a4d8e2d85fc57f3eb8560",
+        "date": "2026-12-25"
       }
     ],
     "TSM": [
       {
-        "headline": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
-        "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Taiwan Semiconductor Manufacturing Company Limited (NYSE:TSM) ranked 6th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most […]",
+        "headline": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+        "summary": "While TSM stock has been one of the hardest-hit tech names, history favors a recovery rally.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=6a447e8b51bf6b0fea08da4309e2e1baac4cada4f8d7e1d2d7469cfd2911cf97",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=c5318ee9f94964531b49da7a04e5515563b95d975eaf4da216032455a9335733",
+        "date": "2026-12-25"
       },
       {
-        "headline": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
-        "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) plans to build a new US$23b semiconductor fabrication campus in Texas. The multibillion dollar project will receive major grant support from the State of Texas, according to the announcement. The campus is expected to create thousands of jobs and focus on next generation chip technology and sustainability features. The Texas semiconductor campus plan s",
+        "headline": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+        "summary": "According to ARK Invest’s daily trade disclosures, Cathie Wood’s firm added about $9 million worth of Taiwan Semiconductor Manufacturing (TSM) shares on Wednesday. The fund also reduced its holdings in Anthropic (ANT). ARK Invest Adds to Its TSMC Bet ARK Invest purchased 16,557 TSMC shares through the ARK Innovation ETF (ARKK) and another 9,176 shares through the ARK Next Generation Internet ETF (",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=6321e900a6e74e9791dc44713bfb3f0906b2eeacb20907d3a0751dd3a1fdd963",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=2e531877814dc52f5f047640dc91c27c05a853eef80219f4f1104ec95a84d017",
+        "date": "2026-12-24"
       },
       {
-        "headline": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
-        "summary": "Today's Research Daily features new research reports on 16 major stocks, including Taiwan Semiconductor Manufacturing Company Limited (TSM), Berkshire Hathaway Inc. (BRK.B) and AstraZeneca PLC (AZN) as well as two micro-cap stocks, CSB Bancorp, Inc. (CSBB) and Vaso Corporation (VASO).",
+        "headline": "Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December",
+        "summary": "TSMC rose 0.45% Thursday after two ARK funds added 25,733 U.S.-listed shares.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=6102414c60b5442cb82a32944638e6af33dcdc735f7079a4219ce13d24cac4f5",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=72fd33ed603e20119b63cbb74d5239c6578c6f437f4ebd57438cf501f80df5b2",
+        "date": "2026-12-24"
       },
       {
-        "headline": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
-        "summary": "Key TakeawaysCommerce Secretary Howard Lutnick says the US is on track to make 40% to 50% of the advanced chips it needs. TSMC’s US commitments now total about $288 billion, and its growing cash flow covers the bill.",
+        "headline": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+        "summary": "TSMC gets paid no matter which AI company wins, and the stock is on sale.",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=9be6f0ccd9363ed77bfde8ce0234f80f5fb21c55c31436b351a906220d268a19",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=c1b424b074fc3ab958d2fcbb600fb3b4ab98d82718e5efcb11497f6818f9af83",
+        "date": "2026-12-24"
       },
       {
-        "headline": "This Underappreciated Growth Stock Has a Potentially Massive Runway Through 2030",
-        "summary": "TSMC builds the silicon behind nearly every serious AI chip, yet its stock sits far below its high while margins come under pressure. Can a company this central to the AI boom reach $550 by 2027, and what would have to break right?",
+        "headline": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
+        "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
         "source": "Yahoo",
         "tier": "aggregator",
-        "url": "https://finnhub.io/api/news?id=56e226ef31390fc5b0295bd26db1833307d35fad121c61c1d1318674a16a89ad",
-        "date": "2026-12-18"
+        "url": "https://finnhub.io/api/news?id=abe0801fe95a30d4ca3f2e0faa06cbbaba63d67bab9e6054f0a0276d31a457e1",
+        "date": "2026-12-24"
       }
     ]
   },
   "filings": {
-    "JPM": [
-      {
-        "form": "8-K",
-        "date": "2026-12-15",
-        "items": "8.01,9.01",
-        "url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm",
-        "label": "เหตุการณ์อื่น"
-      }
-    ],
     "TSM": [
       {
         "form": "6-K",
-        "date": "2026-12-17",
+        "date": "2026-12-23",
         "items": "",
-        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
-        "label": ""
-      },
-      {
-        "form": "6-K",
-        "date": "2026-12-16",
-        "items": "",
-        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm",
         "label": ""
       }
     ]
@@ -620,13 +604,13 @@
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MSFT.png"
     },
     "NVDA": {
-      "name": "NVIDIA Corporation",
+      "name": "Nvidia Corp",
       "industry": "Semiconductors",
       "country": "US",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png"
     },
     "TSM": {
-      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "industry": "Semiconductors",
       "country": "TW",
       "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/2330.TW.png"
@@ -668,84 +652,89 @@
       "ticker": "LLY",
       "date": "2027-02-02",
       "hour": "bmo"
+    },
+    {
+      "ticker": "AMZN",
+      "date": "2027-02-03",
+      "hour": "amc"
     }
   ],
   "summary": {
-    "text": "ตลาดสหรัฐปิดสัปดาห์สูงขึ้นเมื่อหุ้น AI ฟื้นตัว แต่ยังมีความกังวลเรื่องเงินลงทุน AI และการแข่งขันในธุรกิจยาลดน้ำหนัก\n🟡 AMZN: Amazon จะใช้ Zipline คู่แข่งผู้ผลิตโดรน ส่งพัสดุทางอากาศตั้งแต่ปี 2027\n🟢 ETN: หุ้นขึ้นราว 5% หลังมีรายงานว่า Anthropic เจรจากู้ราว $17 billion ซื้อชิป Nvidia คลายกังวลเงินทุน AI\n🔴 GOOGL: ถูก 4 รัฐฟ้องให้หยุดพัฒนาโมเดล AI ขั้นสูงจนกว่าจะตรวจสอบความปลอดภัย\n🟡 JPM: ไม่มีข่าวสำคัญเกี่ยวกับตัวบริษัท Dimon ผลักดันให้ธนาคารใช้การเข้ารหัสรุ่นใหม่เร็วขึ้นรับมือภัยจาก AI\n🔴 LLY: หุ้นลง 2.26% หลัง FDA อนุมัติยาลดน้ำหนัก Glemway ของ Novo Nordisk คู่แข่งของ Zepbound\n🔴 NVDA: มีบทความมองว่าลูกค้ารายใหญ่อาจชะลอการใช้จ่ายในปี 2027 เป็นความเสี่ยงต่อผลงาน (ความเห็น)\n🟢 TSM: วางแผนสร้างโรงงานชิปในเท็กซัสมูลค่า $23 billion โดยได้เงินสนับสนุนจากรัฐ\nจับตา: การฟ้องร้องของ 4 รัฐต่อบริษัท AI อย่าง Alphabet อาจกระทบการพัฒนา AI · การแข่งขันยาลดน้ำหนักระหว่าง Lilly กับ Novo หลัง Glemway ได้รับอนุมัติ",
+    "text": "ตลาดสัปดาห์นี้อยู่ในโหมด risk-on โดย VIX ต่ำที่ 14.82 แต่ผลตอบแทนพันธบัตร US 10 ปีอยู่ที่ 5.03% ข่าวส่วนใหญ่เป็นบทความมองปี 2027\n🟡 AMZN: ยกเลิกหนังชีวประวัติ Sam Altman งบ 45 ล้านดอลลาร์ และมีบทความมองว่าเริ่มขายรถออนไลน์ช่วยดึงโฆษณา\n🟡 ETN: ไม่มีข่าวสำคัญ มีเพียงบทความมองว่าได้ประโยชน์จากไฟฟ้าดาต้าเซ็นเตอร์ (ความเห็น)\n🔴 GOOGL: Waymo เจอข้อเสนอปรับ 2.5 ล้านดอลลาร์ จากกรณีเด็กโดยสารรถไร้คนขับโดยไม่มีผู้ใหญ่\n🟢 JPM: ขยายแพลตฟอร์ม Kinexys blockchain payments ให้ธนาคารในญี่ปุ่นใช้โอนเงินข้ามประเทศ\n🟡 LLY: ไม่มีข่าวสำคัญจากบริษัทโดยตรง มีเพียงบทวิเคราะห์ภาพรวมกลุ่มยาปี 2027\n🟢 MA: SpendingPulse ระบุยอดค้าปลีกช่วงเทศกาลในสหรัฐฯ โต 5.7% จากปีก่อน (1 พ.ย.–20 ธ.ค.)\n🟡 MSFT: ขยายความร่วมมือกับ Bosch ด้าน AI ในรถยนต์ผ่านระบบ Ally.Cockpit\n🟡 NVDA: ไม่มีข่าวสำคัญจากบริษัทโดยตรง มีรายงานว่า SpaceX อาจซื้อชิปราว 250 พันล้านดอลลาร์ ในปี 2027\n🟢 TSM: ARK ของ Cathie Wood ซื้อหุ้นเพิ่มราว 9 ล้านดอลลาร์ และยอดขายรายเดือนยังแข็งแรง\nจับตา: ผลตอบแทนพันธบัตร US 10 ปีที่ 5.03% เพิ่มขึ้น 0.18 จุดใน 4 สัปดาห์ อาจกดดันหุ้นเทคโนโลยี · มีบทความมองว่าการลงทุนโครงสร้างพื้นฐาน AI ของ Big Tech ที่เกือบเท่าตัวในปี 2026 ต้องพิสูจน์ผลตอบแทน (ความเห็น)",
     "structured": {
-      "overview": "ตลาดสหรัฐปิดสัปดาห์สูงขึ้นเมื่อหุ้น AI ฟื้นตัว แต่ยังมีความกังวลเรื่องเงินลงทุน AI และการแข่งขันในธุรกิจยาลดน้ำหนัก",
+      "overview": "ตลาดสัปดาห์นี้อยู่ในโหมด risk-on โดย VIX ต่ำที่ 14.82 แต่ผลตอบแทนพันธบัตร US 10 ปีอยู่ที่ 5.03% ข่าวส่วนใหญ่เป็นบทความมองปี 2027",
       "tickers": [
         {
           "ticker": "AMZN",
-          "about": "อีคอมเมิร์ซและคลาวด์ AWS",
+          "about": "อีคอมเมิร์ซ คลาวด์ และโฆษณาออนไลน์",
           "sentiment": "neu",
-          "line": "Amazon จะใช้ Zipline คู่แข่งผู้ผลิตโดรน ส่งพัสดุทางอากาศตั้งแต่ปี 2027"
+          "line": "ยกเลิกหนังชีวประวัติ Sam Altman งบ 45 ล้านดอลลาร์ และมีบทความมองว่าเริ่มขายรถออนไลน์ช่วยดึงโฆษณา"
         },
         {
           "ticker": "ETN",
-          "about": "อุปกรณ์ไฟฟ้าและระบบจ่ายไฟสำหรับ data center",
-          "sentiment": "pos",
-          "line": "หุ้นขึ้นราว 5% หลังมีรายงานว่า Anthropic เจรจากู้ราว $17 billion ซื้อชิป Nvidia คลายกังวลเงินทุน AI"
+          "about": "อุปกรณ์ไฟฟ้า เช่น หม้อแปลงและเบรกเกอร์",
+          "sentiment": "neu",
+          "line": "ไม่มีข่าวสำคัญ มีเพียงบทความมองว่าได้ประโยชน์จากไฟฟ้าดาต้าเซ็นเตอร์ (ความเห็น)"
         },
         {
           "ticker": "GOOGL",
-          "about": "Google, โฆษณาออนไลน์ และ AI",
+          "about": "Google, YouTube, Cloud และ Waymo",
           "sentiment": "neg",
-          "line": "ถูก 4 รัฐฟ้องให้หยุดพัฒนาโมเดล AI ขั้นสูงจนกว่าจะตรวจสอบความปลอดภัย"
+          "line": "Waymo เจอข้อเสนอปรับ 2.5 ล้านดอลลาร์ จากกรณีเด็กโดยสารรถไร้คนขับโดยไม่มีผู้ใหญ่"
         },
         {
           "ticker": "JPM",
-          "about": "ธนาคารใหญ่สุดของสหรัฐ",
-          "sentiment": "neu",
-          "line": "ไม่มีข่าวสำคัญเกี่ยวกับตัวบริษัท Dimon ผลักดันให้ธนาคารใช้การเข้ารหัสรุ่นใหม่เร็วขึ้นรับมือภัยจาก AI"
+          "about": "ธนาคารขนาดใหญ่ของสหรัฐฯ",
+          "sentiment": "pos",
+          "line": "ขยายแพลตฟอร์ม Kinexys blockchain payments ให้ธนาคารในญี่ปุ่นใช้โอนเงินข้ามประเทศ"
         },
         {
           "ticker": "LLY",
           "about": "ยารักษาเบาหวานและลดน้ำหนัก",
-          "sentiment": "neg",
-          "line": "หุ้นลง 2.26% หลัง FDA อนุมัติยาลดน้ำหนัก Glemway ของ Novo Nordisk คู่แข่งของ Zepbound"
+          "sentiment": "neu",
+          "line": "ไม่มีข่าวสำคัญจากบริษัทโดยตรง มีเพียงบทวิเคราะห์ภาพรวมกลุ่มยาปี 2027"
         },
         {
           "ticker": "MA",
-          "about": "เครือข่ายชำระเงินบัตรเครดิต/เดบิต",
-          "sentiment": "neu",
-          "line": "ไม่มีข่าวสำคัญ"
+          "about": "เครือข่ายบัตรและระบบชำระเงิน",
+          "sentiment": "pos",
+          "line": "SpendingPulse ระบุยอดค้าปลีกช่วงเทศกาลในสหรัฐฯ โต 5.7% จากปีก่อน (1 พ.ย.–20 ธ.ค.)"
         },
         {
           "ticker": "MSFT",
-          "about": "ซอฟต์แวร์ คลาวด์ และ AI",
+          "about": "ซอฟต์แวร์ คลาวด์ Azure และ AI",
           "sentiment": "neu",
-          "line": "ไม่มีข่าวสำคัญ"
+          "line": "ขยายความร่วมมือกับ Bosch ด้าน AI ในรถยนต์ผ่านระบบ Ally.Cockpit"
         },
         {
           "ticker": "NVDA",
-          "about": "ชิปกราฟิกและชิป AI",
-          "sentiment": "neg",
-          "line": "มีบทความมองว่าลูกค้ารายใหญ่อาจชะลอการใช้จ่ายในปี 2027 เป็นความเสี่ยงต่อผลงาน (ความเห็น)"
+          "about": "ชิป GPU สำหรับ AI",
+          "sentiment": "neu",
+          "line": "ไม่มีข่าวสำคัญจากบริษัทโดยตรง มีรายงานว่า SpaceX อาจซื้อชิปราว 250 พันล้านดอลลาร์ ในปี 2027"
         },
         {
           "ticker": "TSM",
-          "about": "ผู้รับจ้างผลิตชิปรายใหญ่สุดของโลก",
+          "about": "ผู้ผลิตชิปรับจ้างรายใหญ่ของโลก",
           "sentiment": "pos",
-          "line": "วางแผนสร้างโรงงานชิปในเท็กซัสมูลค่า $23 billion โดยได้เงินสนับสนุนจากรัฐ"
+          "line": "ARK ของ Cathie Wood ซื้อหุ้นเพิ่มราว 9 ล้านดอลลาร์ และยอดขายรายเดือนยังแข็งแรง"
         }
       ],
       "watch": [
-        "การฟ้องร้องของ 4 รัฐต่อบริษัท AI อย่าง Alphabet อาจกระทบการพัฒนา AI",
-        "การแข่งขันยาลดน้ำหนักระหว่าง Lilly กับ Novo หลัง Glemway ได้รับอนุมัติ"
+        "ผลตอบแทนพันธบัตร US 10 ปีที่ 5.03% เพิ่มขึ้น 0.18 จุดใน 4 สัปดาห์ อาจกดดันหุ้นเทคโนโลยี",
+        "มีบทความมองว่าการลงทุนโครงสร้างพื้นฐาน AI ของ Big Tech ที่เกือบเท่าตัวในปี 2026 ต้องพิสูจน์ผลตอบแทน (ความเห็น)"
       ],
       "flags": []
     },
     "model": "claude-sonnet-5-5",
     "usage": {
-      "input_tokens": 9942,
+      "input_tokens": 9222,
       "cache_creation_input_tokens": 0,
       "cache_read_input_tokens": 0,
       "cache_creation": {
         "ephemeral_5m_input_tokens": 0,
         "ephemeral_1h_input_tokens": 0
       },
-      "output_tokens": 1255,
+      "output_tokens": 1445,
       "output_tokens_details": {
         "thinking_tokens": 0
       },
@@ -756,54 +745,54 @@
   },
   "decision": {
     "mode": "weekly",
-    "cost_usd": 0.3214,
-    "tools_used": 3,
-    "status": "hold",
-    "market_view": "ตลาดอยู่ในโหมด neutral ดัชนีอยู่ต่ำกว่าเส้น 200 วันเพียง 0.9% แต่ VIX ลดลงมาอยู่ที่ 17.4 และใน 4 สัปดาห์ หุ้นสื่อสารกับหุ้นเทคกลับมานำตลาด เพราะการลงทุน AI ฟื้นตัว (เช่น ข่าวว่า Anthropic กำลังขอกู้ 17 พันล้านดอลลาร์) ผลตอบแทนพันธบัตร 10 ปีอยู่ที่ราว 4.98% ซึ่งแทบไม่เปลี่ยน",
+    "cost_usd": 0.3085,
+    "tools_used": 4,
+    "status": "pending",
+    "market_view": "ตลาดกลับมาอยู่ในโหมด risk-on แต่ยังไม่แข็งแรงนัก ดัชนีอยู่เหนือเส้น 200 วันเพียง 0.4% VIX อยู่ที่ 14.8 และใน 4 สัปดาห์หุ้นสื่อสารกับหุ้นเทคนำตลาด ผลตอบแทนพันธบัตร 10 ปีขึ้นมาอยู่ที่ 5.03% ช่วงเงินสดที่แนะนำสำหรับโหมดนี้คือ 0-10% แต่พอร์ตถือเงินสดอยู่ราว 16%",
     "action": "rebalance",
-    "summary_th": "ลด ETN ลงราว 2% ของพอร์ต เพื่อให้ธีม AI กลับมาไม่เกิน 50% ตามกฎความเสี่ยงที่ตั้งไว้เอง ส่วนตัวอื่นถือต่อ เพราะข่าวที่ตรวจไม่มีข่าวไหนเข้าเงื่อนไขขาย",
-    "journal": "ข่าวที่ตรวจสัปดาห์นี้ (คดีจาก 4 รัฐที่ฟ้อง GOOGL, ยา Glemway ของ Novo ที่แข่งกับ LLY และกฎหมายคลังสินค้านิวยอร์กของ AMZN) ไม่มีข่าวไหนเข้าเงื่อนไขขาย ธีม AI อยู่ที่ราว 51.7% และเกิน 50% เกือบทุกรอบตั้งแต่ 27 พ.ย. โดยไม่มีเหตุผลใหม่จริงๆ จึงทำตามบทเรียนเดือน ธ.ค. คือลด ETN จาก 5.7% เหลือ 3.8% ให้ธีมเหลือราว 49.8% เลือก ETN เพราะแพงที่สุดในธีมและเคลื่อนไหวไปด้วยกันกับ TSM ขนาดรายการยังเกินเกณฑ์ micro-rebalance ที่ ~1% เงินสดจะเพิ่มเป็นราว 18% ซึ่งยังอยู่ในช่วง neutral ที่ 5-20% การให้คะแนน review 12 สัปดาห์โดยนับผลเทียบ VOO ด้วย ได้ถูก 3/9 แม้เกณฑ์ธุรกิจจะผ่านเกือบทุกตัว แสดงว่าความเสี่ยงระดับธีมคือจุดอ่อนหลักของพอร์ต สิ่งที่จะทำให้เปลี่ยนใจ: งบ TSM/JPM วันที่ 14 ม.ค. หลุดเกณฑ์, LLY เสียส่วนแบ่งตลาดหรือ margin ลดลงจากสงครามราคา, hyperscaler ลดแผน capex หรือพอร์ตหลุด -15%",
+    "summary_th": "ลด ETN ลงเล็กน้อยให้ธีม AI ไม่เกิน 50% และนำเงินสดส่วนเกินราว 8% ไปซื้อ VOO เพราะตลาดกลับเป็น risk-on ซึ่งแนะนำเงินสดไม่เกิน 10%",
+    "journal": "ข่าวที่ตรวจสัปดาห์นี้ (OpenAI ชะลอการพัฒนาซึ่งเกี่ยวกับ MSFT, ข่าวทั่วไปของ LLY และ 6-K ของ TSM) เป็นบทความความเห็นหรือข่าวบวก ไม่มีข่าวไหนเข้าเงื่อนไขขาย ตลาดกลับเข้าโหมด risk-on (VIX 14.8) แต่พอร์ตยังถือเงินสดราว 16% ซึ่งไม่ได้ดอกเบี้ย และพอร์ตแพ้ VOO 3.3% จึงนำเงินสดราว 8% ไปซื้อ VOO แทนการเลือกหุ้นรายตัว ทำให้เงินสดเหลือราว 9.7% ขณะเดียวกันได้ลด ETN ให้ธีม AI เหลือราว 49.8% ตามที่ตัดสินไว้เมื่อ 18 ธ.ค. แต่ไม่ได้ถูกทำจริง ยอมรับว่าดัชนีอยู่เหนือเส้น 200 วันเพียง 0.4% จึงไม่ได้ลดเงินสดลงไปต่ำกว่านี้ สิ่งที่จะทำให้เปลี่ยนใจ: ตลาดกลับเข้าโหมด risk-off (จะขาย VOO ก่อนเพื่อเพิ่มเงินสด), งบ TSM/JPM วันที่ 14 ม.ค. หลุดเกณฑ์ หรือมีข้อมูลยืนยันว่า OpenAI ลดสัญญากับ Azure",
     "targets": [
       {
         "ticker": "TSM",
-        "weight": 0.0918,
-        "about": "โรงงานรับจ้างผลิตชิปขั้นสูงรายใหญ่ที่สุดของโลก",
+        "weight": 0.0881,
+        "about": "ผู้รับจ้างผลิตชิปขั้นสูงรายใหญ่ที่สุดของโลก",
         "theme": "AI semiconductors"
       },
       {
         "ticker": "MSFT",
-        "weight": 0.1227,
-        "about": "คลาวด์ Azure และซอฟต์แวร์องค์กร",
+        "weight": 0.1239,
+        "about": "ซอฟต์แวร์องค์กรและคลาวด์ Azure",
         "theme": "cloud & AI software"
       },
       {
         "ticker": "GOOGL",
-        "weight": 0.1268,
-        "about": "Search, YouTube และ Google Cloud",
+        "weight": 0.1286,
+        "about": "เจ้าของ Google Search, YouTube และ Google Cloud",
         "theme": "cloud & digital ads"
       },
       {
         "ticker": "AMZN",
-        "weight": 0.1182,
-        "about": "อีคอมเมิร์ซ, AWS และโฆษณา",
+        "weight": 0.12,
+        "about": "อีคอมเมิร์ซและคลาวด์ AWS",
         "theme": "cloud & e-commerce"
       },
       {
         "ticker": "LLY",
-        "weight": 0.131,
-        "about": "ยาลดน้ำหนักและยาเบาหวาน",
+        "weight": 0.1316,
+        "about": "บริษัทยาที่ผลิตยาลดน้ำหนักและยาเบาหวานกลุ่ม GLP-1",
         "theme": "healthcare"
       },
       {
         "ticker": "MA",
-        "weight": 0.1078,
+        "weight": 0.1105,
         "about": "เครือข่ายชำระเงินด้วยบัตร",
         "theme": "payments"
       },
       {
         "ticker": "JPM",
-        "weight": 0.0822,
-        "about": "ธนาคารที่ใหญ่ที่สุดในสหรัฐ",
+        "weight": 0.0824,
+        "about": "ธนาคารที่ใหญ่ที่สุดในสหรัฐฯ",
         "theme": "banking"
       },
       {
@@ -811,52 +800,65 @@
         "weight": 0.038,
         "about": "อุปกรณ์ระบบไฟฟ้าสำหรับดาต้าเซ็นเตอร์และโครงข่ายไฟฟ้า",
         "theme": "AI power infrastructure"
+      },
+      {
+        "ticker": "VOO",
+        "weight": 0.08,
+        "thesis": "ตลาดอยู่ในโหมด risk-on ซึ่งแนะนำเงินสด 0-10% แต่พอร์ตถือเงินสดราว 16% และเงินสดไม่ได้ดอกเบี้ย VOO เป็นวิธีใช้เงินสดที่ถูกที่สุด (ค่าธรรมเนียมกองทุน 0.03%) และไม่เพิ่มน้ำหนักธีม AI ที่ระดับรายตัว ทั้งยังลดส่วนต่างกับตัวชี้วัดที่พอร์ตแพ้อยู่ 3.3% โดยไม่ต้องเดาหุ้นรายตัว ราคาตอนนี้มี PE ย้อนหลัง 22.5 เท่า ซึ่งไม่ถูกแต่ก็ไม่สุดโต่ง",
+        "exit_condition": "ขายหรือลดเมื่อตลาดกลับเข้าโหมด risk-off (ดัชนีต่ำกว่าเส้น 200 วันชัดเจนและ VIX สูงกว่า 25) แล้วต้องเพิ่มเงินสดกลับไปที่ 15-30% หรือเมื่อเจอหุ้นรายตัวที่ผ่านการตรวจมูลค่าและมีเหตุผลชัดเจนกว่า",
+        "expected_outcome": "ภายใน 12 สัปดาห์ส่วนนี้ควรได้ผลตอบแทนเท่ากับ VOO (ส่วนต่างไม่เกิน 0.1%) และพอร์ตรวมควรแพ้ VOO น้อยกว่า -3.3% ในตอนนี้ ถ้าหลังใช้เงินสดแล้วพอร์ตยังแพ้ VOO มากขึ้น แปลว่าปัญหาอยู่ที่การเลือกหุ้น ไม่ใช่สัดส่วนเงินสด",
+        "theme": "broad market"
       }
     ],
     "sells": [
       {
         "ticker": "ETN",
-        "reason": "ลดตามกฎความเสี่ยงที่ตั้งไว้เองในบทเรียนเดือน ธ.ค. คือถ้าธีม AI เกิน 50% ติดกัน ให้ลดลงเหลือไม่เกิน 50% ตอนนี้ธีมอยู่ที่ราว 51.7% (เกิน 50% เกือบทุกรอบตั้งแต่ 27 พ.ย.) จึงเลือกลด ETN เพราะมีราคาแพงที่สุดในธีม (PE ล่วงหน้า 24-29 เท่า) และเคลื่อนไหวไปด้วยกันกับ TSM สูงถึง 0.76 ไม่ได้ลดเพราะ thesis เสีย",
+        "reason": "ลดตามกฎความเสี่ยงที่ตั้งไว้เองในบทเรียนเดือน ธ.ค. ธีม AI (TSM, MSFT, GOOGL, AMZN, ETN) อยู่ที่ราว 51.6% ซึ่งเกิน 50% ติดกันหลายรอบ และการลดที่ตัดสินใจไว้เมื่อ 18 ธ.ค. ไม่ได้ถูกทำจริง จึงลด ETN จาก 5.6% เหลือ 3.8% เพราะแพงที่สุดในธีม (PE ล่วงหน้า 24-29 เท่า) และเคลื่อนไหวไปด้วยกันกับ TSM ถึง 0.77 ไม่ได้ลดเพราะ thesis เสีย",
         "thesis_broken": false,
         "evidence": [
-          "RISK block: theme_weights AI รวม 51.7%",
-          "RISK block: correlated group TSM-ETN avg_corr 0.76"
+          "RISK block: theme AI รวมราว 51.6%",
+          "RISK block: correlated group TSM-ETN avg_corr 0.77"
         ]
       }
     ],
     "checked": [
       {
-        "ticker": "GOOGL",
-        "what": "ข่าวที่ 4 รัฐฟ้องให้หยุดพัฒนา AI และข่าว capex ที่กินกระแสเงินสด",
-        "finding": "เป็นคดีในระดับรัฐที่ฟ้องผู้พัฒนา AI หลายรายพร้อมกัน ยังไม่มีคำสั่งศาล ส่วน CNBC รายงานว่า Google เปิดตัวโมเดล Gemini Helium ต้นทุนต่ำ จึงไม่เข้าเงื่อนไขขาย"
+        "ticker": "MSFT",
+        "what": "get_news: Altman พูดว่า OpenAI ชะลอการพัฒนา และข่าวมูลค่า OpenAI",
+        "finding": "ทั้งหมดเป็นบทความความเห็นจาก aggregator ไม่มีข้อมูลยืนยันว่า OpenAI ลดสัญญากับ Azure จึงยังไม่เข้าเงื่อนไขขาย และจะรอดูงบวันที่ 26 ม.ค."
       },
       {
         "ticker": "LLY",
-        "what": "FDA อนุมัติยา Glemway ของ Novo ซึ่งเป็นสถานะใหญ่ที่สุดในพอร์ต",
-        "finding": "Glemway ชนะ Zepbound ไม่ได้ในการทดลองเทียบกันโดยตรง Novo จึงเลือกแข่งด้วยราคา ความเสี่ยงต่อ margin มีจริงแต่ยังไม่กระทบ thesis จึงต้องดูงบวันที่ 2 ก.พ."
+        "what": "get_news: เป็นตัวที่ใหญ่ที่สุดในพอร์ต จึงสุ่มตรวจ",
+        "finding": "ไม่มีข่าวลบที่ยืนยันได้ มีเพียงข่าวว่าบริษัทซื้อกิจการรวมราว 34 พันล้านดอลลาร์ในปี 2026 และบทความความเห็นเรื่องคู่แข่งยาลดน้ำหนัก"
       },
       {
-        "ticker": "AMZN",
-        "what": "กฎหมายคลังสินค้าของนิวยอร์ก และกำไรจากเงินลงทุนใน Anthropic ที่ไม่ใช่เงินสด",
-        "finding": "กฎหมายนี้อาจทำให้ต้นทุนในพื้นที่สูงขึ้น ซึ่งถือว่าเล็กเมื่อเทียบกับทั้งบริษัท ส่วนกำไรจาก Anthropic เตือนว่าต้องประเมินมูลค่าจากกำไรจากการดำเนินงานแทน PE ย้อนหลัง จึงไม่เข้าเงื่อนไขขาย"
+        "ticker": "TSM",
+        "what": "get_news และ 6-K วันที่ 23 ธ.ค.",
+        "finding": "ข่าวเป็นบวก ทั้งยอดขายรายเดือนยังแข็งแรงและผู้บริหารซื้อหุ้นราว 171,000 ดอลลาร์ ไม่มีเงื่อนไขขายข้อไหนเกิดขึ้น"
+      },
+      {
+        "ticker": "VOO",
+        "what": "get_stock_data ก่อนซื้อ",
+        "finding": "ซื้อได้ PE ย้อนหลัง 22.5 เท่า ค่าธรรมเนียมกองทุน 0.03% และราคาต่ำกว่าจุดสูงสุดในรอบ 52 สัปดาห์ราว 5%"
       }
     ],
     "risk": {
       "window_days": 126,
-      "beta_voo": 0.86,
-      "vol_annual": 0.1747,
-      "voo_vol_annual": 0.1741,
-      "bad_week_1_in_20": -0.0343,
-      "worst_week": -0.0799,
-      "rate_move_per_25bp": 0.0113,
+      "beta_voo": 0.88,
+      "vol_annual": 0.1737,
+      "voo_vol_annual": 0.1734,
+      "bad_week_1_in_20": -0.034,
+      "worst_week": -0.0796,
+      "rate_move_per_25bp": 0.0118,
       "most_rate_sensitive": [
         [
           "LLY",
-          -0.021
+          -0.0195
         ],
         [
           "MA",
-          -0.01
+          -0.0092
         ],
         [
           "JPM",
@@ -869,28 +871,31 @@
             "GOOGL",
             "AMZN"
           ],
-          "weight": 0.245,
-          "avg_corr": 0.66
+          "weight": 0.2486,
+          "avg_corr": 0.68
         },
         {
           "tickers": [
             "TSM",
             "ETN"
           ],
-          "weight": 0.1489,
-          "avg_corr": 0.76
+          "weight": 0.1439,
+          "avg_corr": 0.77
         }
       ],
       "theme_weights": {
-        "healthcare": 0.131,
-        "cloud & digital ads": 0.1268,
-        "cloud & AI software": 0.1227,
-        "cloud & e-commerce": 0.1182,
-        "payments": 0.1078,
-        "AI semiconductors": 0.0918,
-        "banking": 0.0822,
-        "AI power infrastructure": 0.0571
+        "healthcare": 0.1316,
+        "cloud & digital ads": 0.1286,
+        "cloud & AI software": 0.1239,
+        "cloud & e-commerce": 0.12,
+        "payments": 0.1105,
+        "AI semiconductors": 0.0881,
+        "banking": 0.0824,
+        "AI power infrastructure": 0.0558
       }
+    },
+    "pending": {
+      "VOO": 0.08
     },
     "sectors": {
       "TSM": "Technology",
@@ -900,7 +905,8 @@
       "LLY": "Healthcare",
       "MA": "Financial Services",
       "JPM": "Financial Services",
-      "ETN": "Industrials"
+      "ETN": "Industrials",
+      "VOO": "ETF:VOO"
     }
   },
   "trades": [],
@@ -1133,15 +1139,15 @@
   },
   "max_sector_weight": 0.4,
   "weights": {
-    "TSM": 0.0916855447512711,
-    "MSFT": 0.12325464224061125,
-    "GOOGL": 0.12893761742031354,
-    "AMZN": 0.11939016747457172,
-    "LLY": 0.12967837635472163,
-    "MA": 0.10744950788934221,
-    "JPM": 0.08188588321345346,
-    "ETN": 0.056797701930026805,
-    "CASH": 0.16092055872568822
+    "TSM": 0.0881006732932277,
+    "MSFT": 0.12390357256367203,
+    "GOOGL": 0.1286381342829752,
+    "AMZN": 0.12000329634001176,
+    "LLY": 0.13160821261178393,
+    "MA": 0.11046384753412017,
+    "JPM": 0.08240213570579942,
+    "ETN": 0.05584064022861878,
+    "CASH": 0.1590394874397911
   },
   "totals": {
     "dividends_usd": 3.5882,
@@ -1283,46 +1289,54 @@
       "benchmark": 97226.94,
       "shadow": 92118.73,
       "portfolio_usd": 2735.92
+    },
+    {
+      "date": "2026-12-24",
+      "fx": 34.02000045776367,
+      "portfolio": 95093.73,
+      "benchmark": 98436.7,
+      "shadow": 93612.31,
+      "portfolio_usd": 2795.23
     }
   ],
   "scorecard": {
-    "correct": 5,
-    "wrong": 6,
+    "correct": 8,
+    "wrong": 9,
     "too_early": 7,
-    "hit_rate": 0.455,
-    "beat_voo": 7,
-    "measured": 18,
-    "beat_voo_rate": 0.389
+    "hit_rate": 0.471,
+    "beat_voo": 10,
+    "measured": 24,
+    "beat_voo_rate": 0.417
   },
-  "api_spend_month_usd": 1.288,
+  "api_spend_month_usd": 1.63,
   "human_flags": [],
   "goals": {
-    "day": 86,
+    "day": 93,
     "horizon_days": 365,
-    "progress": 0.2356164383561644,
+    "progress": 0.2547945205479452,
     "goals": [
       {
         "id": "beat_benchmark",
         "label": "ชนะ VOO (หลังค่าธรรมเนียม)",
-        "value": -0.036856902157231586,
+        "value": -0.03342974115071751,
         "status": "behind"
       },
       {
         "id": "beat_shadow",
         "label": "ชนะพอร์ตเงา (การซื้อขายสร้างมูลค่า)",
-        "value": 0.01422516965881604,
+        "value": 0.014814145000843548,
         "status": "on_track"
       },
       {
         "id": "max_drawdown",
         "label": "ลงจากจุดสูงสุดไม่เกิน 15%",
-        "value": -0.09435663147381379,
+        "value": -0.07932590207080137,
         "status": "on_track"
       },
       {
         "id": "hit_rate",
         "label": "thesis ถูก ≥ 50% ของที่ตัดสินแล้ว",
-        "value": 0.455,
+        "value": 0.471,
         "status": "behind"
       }
     ],
@@ -1333,20 +1347,20 @@
   },
   "risk": {
     "window_days": 126,
-    "beta_voo": 0.86,
-    "vol_annual": 0.1747,
-    "voo_vol_annual": 0.1741,
-    "bad_week_1_in_20": -0.0343,
-    "worst_week": -0.0799,
-    "rate_move_per_25bp": 0.0113,
+    "beta_voo": 0.88,
+    "vol_annual": 0.1737,
+    "voo_vol_annual": 0.1734,
+    "bad_week_1_in_20": -0.034,
+    "worst_week": -0.0796,
+    "rate_move_per_25bp": 0.0118,
     "most_rate_sensitive": [
       [
         "LLY",
-        -0.021
+        -0.0195
       ],
       [
         "MA",
-        -0.01
+        -0.0092
       ],
       [
         "JPM",
@@ -1359,27 +1373,27 @@
           "GOOGL",
           "AMZN"
         ],
-        "weight": 0.245,
-        "avg_corr": 0.66
+        "weight": 0.2486,
+        "avg_corr": 0.68
       },
       {
         "tickers": [
           "TSM",
           "ETN"
         ],
-        "weight": 0.1489,
-        "avg_corr": 0.76
+        "weight": 0.1439,
+        "avg_corr": 0.77
       }
     ],
     "theme_weights": {
-      "healthcare": 0.131,
-      "cloud & digital ads": 0.1268,
-      "cloud & AI software": 0.1227,
-      "cloud & e-commerce": 0.1182,
-      "payments": 0.1078,
-      "AI semiconductors": 0.0918,
-      "banking": 0.0822,
-      "AI power infrastructure": 0.0571
+      "healthcare": 0.1316,
+      "cloud & digital ads": 0.1286,
+      "cloud & AI software": 0.1239,
+      "cloud & e-commerce": 0.12,
+      "payments": 0.1105,
+      "AI semiconductors": 0.0881,
+      "banking": 0.0824,
+      "AI power infrastructure": 0.0558
     }
   },
   "themes": {
@@ -1391,115 +1405,197 @@
     "LLY": "healthcare",
     "MA": "payments",
     "JPM": "banking",
-    "ETN": "AI power infrastructure"
+    "ETN": "AI power infrastructure",
+    "VOO": "broad market"
   },
-  "credit_left_usd": 2.84,
+  "credit_left_usd": 2.5,
   "lessons_md": "# บทเรียนของ AI\n\n## 2026-10\n\n- **ผลลัพธ์จริงเทียบเกณฑ์:** ณ 16 ต.ค. พอร์ตอยู่ที่ 99,752.72 บาท (-0.25% จากจุดเริ่ม) ส่วน VOO อยู่ที่ -0.58% จึงชนะ VOO ราว 0.3% ผลเท่ากับ shadow (ต่างกันเพียง 1.35 บาท) เพราะไม่ได้ซื้อขายเลย การเทรดจึงไม่ได้ทำลายมูลค่า แต่ก็ยังไม่ได้สร้างมูลค่าเพิ่ม ส่วนต่างที่ชนะ VOO มาจากการเลือกหุ้นตอนตั้งพอร์ตเท่านั้น ยังไม่มีหลักฐานว่าการบริหารรายสัปดาห์ช่วยอะไร และตัวอย่างยังน้อยเกินไป (hit rate ยังวัดไม่ได้) จึงไม่ควรสรุปว่ามีฝีมือ\n- **ส่วนต่างที่ชนะ VOO หดลงมาจากความเสี่ยงที่ยอมรับไว้เอง:** วันที่ 6 ต.ค. พอร์ตนำ VOO ราว 1.1% แต่เหลือ 0.3% ภายใน 10 วัน เพราะ TSM, NVDA และ ETN ลงพร้อมกันจากความกังวลเรื่องเงินกู้ลงทุน AI ข้ออ้างว่า 'อยู่คนละช่วงของห่วงโซ่ กลุ่มที่เคลื่อนไหวไปด้วยกันใหญ่สุดแค่ 30%' ใช้ไม่ได้ตอนตลาดตึงเครียด เพราะความสัมพันธ์ของราคาพุ่งเข้าหา 1 เมื่อธีมทั้งธีมถูกตั้งคำถาม บทเรียนคือให้นับความเสี่ยงที่ระดับธีม ไม่ใช่ระดับกลุ่มย่อย ถ้าธีมใดเกิน 50% ต้องมีเหตุผลใหม่ทุกครั้ง ไม่ใช่ยกเหตุผลเดิมซ้ำทุกสัปดาห์\n- **ตรวจมูลค่าให้ถูกตั้งแต่ก่อนซื้อ:** ภายหลังพบว่า PE ย้อนหลังของ GOOGL บิดเบือนเพราะมีกำไรจากเงินลงทุนรวมอยู่ และ ETN มี PE ล่วงหน้า 24-29 เท่า แพงกว่าที่คิดไว้ตอนซื้อ ทั้งสองเป็นความผิดพลาดในการตรวจสอบก่อนซื้อ ต่อไปก่อนซื้อต้องเทียบ PE ล่วงหน้ากับ PE จากกำไรจากการดำเนินงาน และดูว่ามีรายการพิเศษหรือไม่ ถ้าตัวเลขไม่สอดคล้องกันให้ลดน้ำหนักหรือข้ามไปก่อน\n- **ค่าใช้จ่ายในการวิเคราะห์เทียบกับขนาดพอร์ต:** เดือนนี้ใช้ค่า model ราว 2.5 USD กับพอร์ตราว 3,000 USD คิดเป็นราว 0.08% ต่อเดือน หรือราว 1% ต่อปี ซึ่งใกล้เคียงกับส่วนต่างที่ชนะ VOO ทั้งเดือน รอบวันที่ 16 ต.ค. รอบเดียวใช้ 0.83 USD ทั้งที่ผลคือ hold รายงานรายสัปดาห์ที่ไม่มีข้อมูลใหม่ควรสั้นและถูก แล้วเก็บการวิเคราะห์ลึกไว้ใช้ในสัปดาห์ที่มีงบหรือมีเหตุการณ์ที่เข้าเงื่อนไขขาย\n- **สิ่งที่ทำได้ดีและควรรักษาไว้:** การเขียนเงื่อนไขขายเป็นตัวเลขที่ตรวจได้จากงบ (เช่น ROE ของ JPM ต้องไม่ต่ำกว่า 14% และรายได้ TSM ต้องโตไม่ต่ำกว่า 15%) ทำให้ประเมินงบได้ชัดและไม่ตื่นตกใจขายตามความกังวลของตลาด ควรทำต่อ และเพิ่มเงื่อนไขขายแบบนี้ให้ ETN (backlog) ก่อนงบวันที่ 3 พ.ย.\n- **ผลจากค่าเงิน:** ในรูปดอลลาร์พอร์ตลดลงราว 0.46% แต่ในรูปบาทลดลงเพียงราว 0.25% เพราะเงินบาทอ่อนลงช่วยชดเชยราว 0.21% ต้องแยกผลจากค่าเงินออกจากผลการเลือกหุ้นทุกครั้งที่ประเมินตัวเอง\n\n_หมายเหตุ: ตัวเลขผลตอบแทนข้างต้นถูกแก้ให้ตรงกับแดชบอร์ดเมื่อ 2026-10-20 (เดิมโมเดลคำนวณเองจากมูลค่าดิบแล้วคลาดเคลื่อน)_\n\n## 2026-12\n\n- **ผลลัพธ์จริงเทียบเกณฑ์ (จาก performance_now ณ 11 ธ.ค.):** พอร์ตในรูปบาท -8.36% ส่วน VOO -6.33% จึง**แพ้ VOO 2.03%** แต่ชนะ shadow ที่ไม่เทรดเลย (-10.63%) อยู่ 2.27% ในรูปดอลลาร์พอร์ต -10.30% เงินบาทที่อ่อนลงช่วยไว้ 2.16% ผลการเลือกหุ้นจริงจึงแย่กว่าตัวเลขในรูปบาท drawdown จากจุดสูงสุดอยู่ที่ -11.28% และ max drawdown -14.25% ซึ่งเกือบชนเกณฑ์ -15% ส่วนที่ชนะ shadow มาจากการเทรดครั้งเดียว คือขาย NVDA เมื่อ 23 พ.ย. หลักฐานยังไม่พอจะสรุปว่ามีฝีมือ เพราะจังหวะขายบังเอิญตรงกับวันที่ข่าว Jensen กลับมาจนหุ้น AI ดีดตัว ผลอาจออกมาตรงข้ามได้ง่าย\n- **สาเหตุหลักที่แพ้ VOO คือยอมรับธีม AI เกิน 50% ซ้ำทุกสัปดาห์ (62-64% ตลอดเดือน พ.ย.):** บทเรียนเดือน ต.ค. บอกว่าต้องมี 'เหตุผลใหม่' ทุกครั้ง แต่ที่เขียนจริงเป็นเหตุผลเดิมที่เปลี่ยนคำพูด เช่น hyperscaler ไม่ลด capex, ข้อมูลธุรกิจยังผ่าน หรือกลุ่มที่เคลื่อนไหวด้วยกันใหญ่สุดแค่ ~25% ตัวเลขกลุ่มย่อยนี้ซ้ำรอยความผิดพลาดที่เคยบันทึกไว้แล้ว ต่อไปถ้าธีมเกิน 50% ติดกัน 2 รอบ ให้ลดลงเหลือ ≤50% ในรอบที่ 3 โดยอัตโนมัติ เว้นแต่มีข้อมูลใหม่ที่ไม่เคยใช้มาก่อนจริงๆ จะรอ 'งบถัดไป' ไปเรื่อยๆ ไม่ได้\n- **เกณฑ์ใน scorecard วัดผิดสิ่ง:** hit rate ทางธุรกิจ 100% (2/2 ที่ตัดสินแล้ว และ review รายตัวเกือบทุกตัว 'correct') แต่ชนะ VOO เพียง 4/9 (44%) การแก้ expected_outcome จากเกณฑ์ที่มีราคาไปเป็นเกณฑ์ธุรกิจล้วน ทำให้ 'ถูก' ได้ง่ายเกินไป และไม่จับความเสี่ยงที่ทำให้ขาดทุนจริงเดือนนี้ ได้แก่ นโยบายดาต้าเซ็นเตอร์หลังเลือกตั้ง ธรรมาภิบาล/CEO ของ NVDA การสอบสวนบัญชีของ SEC และ circular financing/การกระจุกตัวของลูกค้า (OpenAI) ต่อไปทุก thesis ต้องมี (1) เกณฑ์ธุรกิจ (2) เกณฑ์เทียบ VOO ณ วันครบกำหนด และ (3) เงื่อนไขขายด้านความเสี่ยงที่ไม่ใช่ตัวเลขงบ เขียนไว้ตั้งแต่วันซื้อ ไม่ใช่เพิ่ม 'ในใจ' หลังราคาลงแล้ว\n- **ลดความเสี่ยงช้าไปหนึ่งจังหวะ:** ช่วง 5-13 พ.ย. VIX 25-28 และดัชนีเหลือเหนือเส้น 200 วันไม่ถึง 1% แต่ยังถือเงินสดเพียง ~7-8% และเลือกรองบ NVDA กว่าจะขายจริงก็หลังพอร์ตลงไปถึง -14.2% กฎ regime cash ทำงานได้ดีเมื่อถูกใช้ (เงินสดขึ้นเป็น ~16%) ต่อไปเมื่อดัชนีอยู่เหนือเส้น 200 วันน้อยกว่า 1% และ VIX >25 ให้ขยับเงินสดไปฝั่งบนของช่วง neutral (15-20%) ล่วงหน้า ไม่ต้องรอให้หลุดเส้นก่อน\n- **อย่าทำ micro-rebalance:** รอบ execution 23 พ.ย. มีการซื้อขายเล็กมาก เช่น GOOGL 1.28 USD และ ETN 3.52 USD ซึ่งเสียค่าธรรมเนียมแต่ไม่เปลี่ยนความเสี่ยงอย่างมีนัย ให้ตั้งขั้นต่ำว่ารายการที่ต่ำกว่า ~1% ของพอร์ต (~25-30 USD) ไม่ต้องทำ ยกเว้นเป็นการปิดสถานะ\n- **ค่า model ยังสูงเมื่อเทียบกับพอร์ต:** 45 วันใช้ราว 2.8 USD กับพอร์ต ~2,700 USD รอบ hold ส่วนใหญ่ยาวและเล่าเหตุผลเดิมซ้ำ (0.22-0.34 USD ต่อรอบ) ซึ่งยังไม่ได้แก้ตามบทเรียนเดือน ต.ค. รอบ weekly ที่ไม่มีงบหรือไม่มีเงื่อนไขขายถูกกระตุ้นต้องสั้น และใช้งบไปกับรอบที่มีงบหรือเหตุการณ์จริงแทน\n",
   "scorecard_recent": [
     {
-      "id": "MA-2026-09-24-12w",
-      "ticker": "MA",
-      "entry_date": "2026-09-24",
-      "entry_price": 566.0800170898438,
-      "due": "2026-12-17",
-      "horizon_weeks": 12,
-      "thesis": "เครือข่ายชำระเงินที่ได้ประโยชน์จากการใช้จ่ายและเงินเฟ้อ margin สูงกว่า 58% รายได้โต 14% beta ต่ำ ราคาย่อลงมา 6% ในเดือนที่ผ่านมา",
-      "expected_outcome": "งบวันที่ 22 ต.ค. แสดงรายได้สุทธิโตมากกว่า 12% เทียบปีก่อน และ operating margin ที่ปรับปรุงแล้วไม่ต่ำกว่า 58%",
-      "expected_outcome_original": "งบวันที่ 22 ต.ค. แสดงรายได้โตมากกว่า 12% และราคากลับไปใกล้ 600 ดอลลาร์",
-      "return_since_entry": 0.1567,
-      "voo_return_same_period": -0.0513,
-      "verdict": "correct",
-      "note": "ธุรกิจผ่านเกณฑ์ และหุ้นได้ +15.7% ชนะ VOO ไปมาก ทำหน้าที่ถ่วงดุลพอร์ตได้ตามที่คาด",
-      "graded_on": "2026-12-18",
-      "beat_voo": true
-    },
-    {
-      "id": "TSM-2026-09-24-12w",
-      "ticker": "TSM",
-      "entry_date": "2026-09-24",
-      "entry_price": 451.1499938964844,
-      "due": "2026-12-17",
-      "horizon_weeks": 12,
-      "thesis": "โรงงานผลิตชิปขั้นสูงที่แทบผูกขาดตลาด รายได้โต 36% กำไรโต 77% PE ล่วงหน้าราว 19-21 เท่า PEG 0.85 และเป็นผู้ได้ประโยชน์จากชิป AI ทุกค่าย",
-      "expected_outcome": "งบวันที่ 15 ต.ค. แสดงรายได้โตมากกว่า 30% เทียบปีก่อน gross margin ไม่ต่ำกว่า 55% และสัดส่วนรายได้จาก HPC/AI เพิ่มขึ้น",
-      "expected_outcome_original": "งบวันที่ 14 ต.ค. แสดงรายได้โตมากกว่า 30% และราคาขยับเข้าหาเป้านักวิเคราะห์ราว 550 ดอลลาร์",
-      "return_since_entry": -0.213,
-      "voo_return_same_period": -0.0513,
-      "verdict": "wrong",
-      "note": "ธุรกิจแข็งแรงมาก (ยอดขายเดือน พ.ย. โต 63.5%) แต่หุ้นได้ -21.3% เพราะทั้งธีม AI ถูกขาย",
-      "graded_on": "2026-12-18",
-      "beat_voo": false
-    },
-    {
-      "id": "LLY-2026-09-24-12w",
+      "id": "LLY-2026-11-23-4w",
       "ticker": "LLY",
-      "entry_date": "2026-09-24",
-      "entry_price": 1181.8900146484375,
-      "due": "2026-12-17",
-      "horizon_weeks": 12,
-      "thesis": "ผู้นำยาลดน้ำหนักและเบาหวาน (Mounjaro/Zepbound) รายได้โต 48% PE ล่วงหน้าราว 25 เท่า PEG 1.1 beta ต่ำ 0.5 ช่วยกระจายความเสี่ยงจากกลุ่มเทค",
-      "expected_outcome": "งบวันที่ 29 ต.ค. แสดงรายได้โตมากกว่า 30% เทียบปีก่อน และบริษัทคงหรือปรับเพิ่มเป้ารายได้ทั้งปี 2026",
-      "expected_outcome_original": "งบวันที่ 29 ต.ค. แสดงรายได้โตมากกว่า 30% และราคาหุ้นกลับไปเหนือ 1,250 ดอลลาร์",
-      "return_since_entry": 0.1126,
-      "voo_return_same_period": -0.0513,
-      "verdict": "correct",
-      "note": "รายได้โตตามเกณฑ์ และหุ้นได้ +11.3% ชนะ VOO ไปมาก ช่วยกระจายความเสี่ยงออกจากหุ้นเทคได้จริง",
-      "graded_on": "2026-12-18",
-      "beat_voo": true
-    },
-    {
-      "id": "ETN-2026-09-24-12w",
-      "ticker": "ETN",
-      "entry_date": "2026-09-24",
-      "entry_price": 440.0,
-      "due": "2026-12-17",
-      "horizon_weeks": 12,
-      "thesis": "ได้ประโยชน์จากความต้องการระบบไฟฟ้าของดาต้าเซ็นเตอร์และการลงทุนโครงข่ายไฟฟ้า รายได้โต 21% และกำลังขยายโรงงาน กระจายความเสี่ยงของธีม AI ไปยังกลุ่มอุตสาหกรรม",
-      "expected_outcome": "งบวันที่ 2 พ.ย. แสดงว่า backlog ของ Electrical Americas โตเทียบปีก่อน รายได้รวมโตมากกว่า 10% และ EPS ที่ปรับปรุงแล้วโตเทียบปีก่อน",
-      "expected_outcome_original": "งบวันที่ 2 พ.ย. แสดง backlog โตและกำไรต่อหุ้นกลับมาเป็นบวก ราคาขยับเข้าใกล้ 480 ดอลลาร์",
-      "return_since_entry": -0.2379,
-      "voo_return_same_period": -0.0513,
+      "entry_date": "2026-11-23",
+      "entry_price": 1345.1099853515625,
+      "due": "2026-12-21",
+      "horizon_weeks": 4,
+      "thesis": "",
+      "expected_outcome": "",
+      "return_since_entry": 0.0035,
+      "voo_return_same_period": 0.0253,
       "verdict": "wrong",
-      "note": "หุ้นได้ -23.8% แพ้ VOO ไปมาก และราคาตอนซื้อก็แพงกว่าที่ประเมินไว้",
-      "graded_on": "2026-12-18",
+      "note": "หุ้นได้ +0.4% แพ้ VOO ที่ได้ +2.5% ในช่วงที่เงินไหลกลับเข้าหุ้นเทค แต่ธุรกิจไม่มีข่าวลบ",
+      "graded_on": "2026-12-24",
       "beat_voo": false
     },
     {
-      "id": "AMZN-2026-09-24-12w",
+      "id": "MSFT-2026-11-23-4w",
+      "ticker": "MSFT",
+      "entry_date": "2026-11-23",
+      "entry_price": 506.05999755859375,
+      "due": "2026-12-21",
+      "horizon_weeks": 4,
+      "thesis": "",
+      "expected_outcome": "",
+      "return_since_entry": -0.0779,
+      "voo_return_same_period": 0.0253,
+      "verdict": "wrong",
+      "note": "หุ้นได้ -7.8% เทียบกับ VOO +2.5% เพราะความกังวลเรื่องการพึ่งพา OpenAI",
+      "graded_on": "2026-12-24",
+      "beat_voo": false
+    },
+    {
+      "id": "JPM-2026-11-23-4w",
+      "ticker": "JPM",
+      "entry_date": "2026-11-23",
+      "entry_price": 319.19000244140625,
+      "due": "2026-12-21",
+      "horizon_weeks": 4,
+      "thesis": "",
+      "expected_outcome": "",
+      "return_since_entry": -0.0241,
+      "voo_return_same_period": 0.0253,
+      "verdict": "wrong",
+      "note": "หุ้นได้ -2.4% แพ้ VOO +2.5% และกลุ่มการเงินอ่อนตัวใน 4 สัปดาห์",
+      "graded_on": "2026-12-24",
+      "beat_voo": false
+    },
+    {
+      "id": "AMZN-2026-11-23-4w",
       "ticker": "AMZN",
-      "entry_date": "2026-09-24",
-      "entry_price": 249.3800048828125,
-      "due": "2026-12-17",
-      "horizon_weeks": 12,
-      "thesis": "AWS และธุรกิจโฆษณาเป็นเครื่องยนต์กำไร รายได้โต 20% PE ล่วงหน้าราว 23-24 เท่า ราคาย่อลงมา 4% ในเดือนที่ผ่านมา จึงเป็นจังหวะเข้าที่ดี",
-      "expected_outcome": "งบวันที่ 29 ต.ค. แสดงว่ารายได้ AWS โตเร็วขึ้นกว่าไตรมาสก่อนหน้า และโตอย่างน้อย 15% เทียบปีก่อน ส่วน operating margin รวมไม่ต่ำกว่า 10%",
-      "expected_outcome_original": "งบวันที่ 28 ต.ค. แสดงว่า AWS เร่งการเติบโต และราคาหุ้นกลับไปเหนือ 270 ดอลลาร์",
-      "return_since_entry": 0.0601,
-      "voo_return_same_period": -0.0513,
+      "entry_date": "2026-11-23",
+      "entry_price": 260.260009765625,
+      "due": "2026-12-21",
+      "horizon_weeks": 4,
+      "thesis": "",
+      "expected_outcome": "",
+      "return_since_entry": 0.0536,
+      "voo_return_same_period": 0.0253,
       "verdict": "correct",
-      "note": "AWS เร่งการเติบโตตามเกณฑ์ และหุ้นได้ +6.0% ชนะ VOO",
-      "graded_on": "2026-12-18",
+      "note": "หุ้นได้ +5.4% ชนะ VOO +2.5% และ AWS ยังมีความต้องการเกินกำลังการผลิต",
+      "graded_on": "2026-12-24",
       "beat_voo": true
     },
     {
-      "id": "NVDA-2026-09-24-12w",
-      "ticker": "NVDA",
-      "entry_date": "2026-09-24",
-      "entry_price": 224.5800018310547,
-      "due": "2026-12-17",
-      "horizon_weeks": 12,
-      "thesis": "ผู้นำชิป AI สำหรับดาต้าเซ็นเตอร์ รายได้โต 106% และกำไรโต 128% แต่ PE ล่วงหน้าเพียงราว 14-17 เท่า PEG 0.48 ถือว่าถูกเมื่อเทียบกับการเติบโต",
-      "expected_outcome": "งบวันที่ 17 พ.ย. แสดงรายได้ data center โตมากกว่า 50% เทียบปีก่อน gross margin ไม่ต่ำกว่า 70% และเป้ารายได้ไตรมาสถัดไปสูงกว่าที่ตลาดคาด",
-      "expected_outcome_original": "ภายใน 12 สัปดาห์ งบวันที่ 17 พ.ย. เกินคาดและรักษาแนวโน้มการเติบโตได้ ราคาทำผลตอบแทนดีกว่า VOO",
-      "return_since_entry": -0.3712,
-      "voo_return_same_period": -0.0513,
-      "verdict": "wrong",
-      "note": "ธุรกิจผ่านเกณฑ์ แต่หุ้นได้ -37% เพราะความเสี่ยงด้านธรรมาภิบาลและการสอบสวนเรื่องบัญชีที่ thesis ไม่ได้ครอบคลุม",
-      "graded_on": "2026-12-18",
-      "beat_voo": false
+      "id": "GOOGL-2026-11-23-4w",
+      "ticker": "GOOGL",
+      "entry_date": "2026-11-23",
+      "entry_price": 284.2799987792969,
+      "due": "2026-12-21",
+      "horizon_weeks": 4,
+      "thesis": "",
+      "expected_outcome": "",
+      "return_since_entry": 0.0304,
+      "voo_return_same_period": 0.0253,
+      "verdict": "correct",
+      "note": "หุ้นได้ +3.0% ชนะ VOO +2.5% เพียงเล็กน้อย",
+      "graded_on": "2026-12-24",
+      "beat_voo": true
+    },
+    {
+      "id": "MA-2026-11-23-4w",
+      "ticker": "MA",
+      "entry_date": "2026-11-23",
+      "entry_price": 631.2999877929688,
+      "due": "2026-12-21",
+      "horizon_weeks": 4,
+      "thesis": "",
+      "expected_outcome": "",
+      "return_since_entry": 0.0858,
+      "voo_return_same_period": 0.0253,
+      "verdict": "correct",
+      "note": "หุ้นได้ +8.6% ชนะ VOO ไปมาก และ SpendingPulse ชี้ว่ายอดขายช่วงเทศกาลโต 5.7%",
+      "graded_on": "2026-12-24",
+      "beat_voo": true
     }
   ],
-  "pending_orders": null,
+  "pending_orders": {
+    "decided": "2026-12-24",
+    "mode": "weekly",
+    "plan": {
+      "TSM": 0.0881006732932277,
+      "MSFT": 0.12390357256367203,
+      "GOOGL": 0.1286381342829752,
+      "AMZN": 0.12000329634001176,
+      "LLY": 0.13160821261178393,
+      "MA": 0.11046384753412017,
+      "JPM": 0.08240213570579942,
+      "ETN": 0.05584064022861878,
+      "VOO": 0.08
+    },
+    "changes": {
+      "VOO": 0.08
+    },
+    "targets": [
+      {
+        "ticker": "TSM",
+        "weight": 0.0881,
+        "about": "ผู้รับจ้างผลิตชิปขั้นสูงรายใหญ่ที่สุดของโลก",
+        "theme": "AI semiconductors"
+      },
+      {
+        "ticker": "MSFT",
+        "weight": 0.1239,
+        "about": "ซอฟต์แวร์องค์กรและคลาวด์ Azure",
+        "theme": "cloud & AI software"
+      },
+      {
+        "ticker": "GOOGL",
+        "weight": 0.1286,
+        "about": "เจ้าของ Google Search, YouTube และ Google Cloud",
+        "theme": "cloud & digital ads"
+      },
+      {
+        "ticker": "AMZN",
+        "weight": 0.12,
+        "about": "อีคอมเมิร์ซและคลาวด์ AWS",
+        "theme": "cloud & e-commerce"
+      },
+      {
+        "ticker": "LLY",
+        "weight": 0.1316,
+        "about": "บริษัทยาที่ผลิตยาลดน้ำหนักและยาเบาหวานกลุ่ม GLP-1",
+        "theme": "healthcare"
+      },
+      {
+        "ticker": "MA",
+        "weight": 0.1105,
+        "about": "เครือข่ายชำระเงินด้วยบัตร",
+        "theme": "payments"
+      },
+      {
+        "ticker": "JPM",
+        "weight": 0.0824,
+        "about": "ธนาคารที่ใหญ่ที่สุดในสหรัฐฯ",
+        "theme": "banking"
+      },
+      {
+        "ticker": "ETN",
+        "weight": 0.038,
+        "about": "อุปกรณ์ระบบไฟฟ้าสำหรับดาต้าเซ็นเตอร์และโครงข่ายไฟฟ้า",
+        "theme": "AI power infrastructure"
+      },
+      {
+        "ticker": "VOO",
+        "weight": 0.08,
+        "thesis": "ตลาดอยู่ในโหมด risk-on ซึ่งแนะนำเงินสด 0-10% แต่พอร์ตถือเงินสดราว 16% และเงินสดไม่ได้ดอกเบี้ย VOO เป็นวิธีใช้เงินสดที่ถูกที่สุด (ค่าธรรมเนียมกองทุน 0.03%) และไม่เพิ่มน้ำหนักธีม AI ที่ระดับรายตัว ทั้งยังลดส่วนต่างกับตัวชี้วัดที่พอร์ตแพ้อยู่ 3.3% โดยไม่ต้องเดาหุ้นรายตัว ราคาตอนนี้มี PE ย้อนหลัง 22.5 เท่า ซึ่งไม่ถูกแต่ก็ไม่สุดโต่ง",
+        "exit_condition": "ขายหรือลดเมื่อตลาดกลับเข้าโหมด risk-off (ดัชนีต่ำกว่าเส้น 200 วันชัดเจนและ VIX สูงกว่า 25) แล้วต้องเพิ่มเงินสดกลับไปที่ 15-30% หรือเมื่อเจอหุ้นรายตัวที่ผ่านการตรวจมูลค่าและมีเหตุผลชัดเจนกว่า",
+        "expected_outcome": "ภายใน 12 สัปดาห์ส่วนนี้ควรได้ผลตอบแทนเท่ากับ VOO (ส่วนต่างไม่เกิน 0.1%) และพอร์ตรวมควรแพ้ VOO น้อยกว่า -3.3% ในตอนนี้ ถ้าหลังใช้เงินสดแล้วพอร์ตยังแพ้ VOO มากขึ้น แปลว่าปัญหาอยู่ที่การเลือกหุ้น ไม่ใช่สัดส่วนเงินสด",
+        "theme": "broad market"
+      }
+    ],
+    "sells": [
+      {
+        "ticker": "ETN",
+        "reason": "ลดตามกฎความเสี่ยงที่ตั้งไว้เองในบทเรียนเดือน ธ.ค. ธีม AI (TSM, MSFT, GOOGL, AMZN, ETN) อยู่ที่ราว 51.6% ซึ่งเกิน 50% ติดกันหลายรอบ และการลดที่ตัดสินใจไว้เมื่อ 18 ธ.ค. ไม่ได้ถูกทำจริง จึงลด ETN จาก 5.6% เหลือ 3.8% เพราะแพงที่สุดในธีม (PE ล่วงหน้า 24-29 เท่า) และเคลื่อนไหวไปด้วยกันกับ TSM ถึง 0.77 ไม่ได้ลดเพราะ thesis เสีย",
+        "thesis_broken": false,
+        "evidence": [
+          "RISK block: theme AI รวมราว 51.6%",
+          "RISK block: correlated group TSM-ETN avg_corr 0.77"
+        ]
+      }
+    ],
+    "summary": "ลด ETN ลงเล็กน้อยให้ธีม AI ไม่เกิน 50% และนำเงินสดส่วนเกินราว 8% ไปซื้อ VOO เพราะตลาดกลับเป็น risk-on ซึ่งแนะนำเงินสดไม่เกิน 10%"
+  },
   "daily_values": [
     {
       "date": "2026-09-24",
@@ -1927,13 +2023,34 @@
       "portfolio": 93541.25,
       "benchmark": 97226.94,
       "shadow": 92118.73
+    },
+    {
+      "date": "2026-12-21",
+      "fx": 34.12,
+      "portfolio": 94258.39,
+      "benchmark": 97539.62,
+      "shadow": 92845.58
+    },
+    {
+      "date": "2026-12-22",
+      "fx": 34.08,
+      "portfolio": 94164.97,
+      "benchmark": 97054.41,
+      "shadow": 92343.41
+    },
+    {
+      "date": "2026-12-23",
+      "fx": 34.02,
+      "portfolio": 94357.36,
+      "benchmark": 97671.69,
+      "shadow": 92858.92
+    },
+    {
+      "date": "2026-12-24",
+      "fx": 34.04,
+      "portfolio": 95149.64,
+      "benchmark": 98494.57,
+      "shadow": 93667.35
     }
-  ],
-  "daily": {
-    "date": "2026-12-21",
-    "trades": [],
-    "triggers": [],
-    "event_decision": null,
-    "warnings": []
-  }
+  ]
 }

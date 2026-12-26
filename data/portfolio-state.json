@@ -4,7 +4,7 @@
   "fx_inception": 33.349998474121094,
   "start_capital_thb": 100000,
   "start_capital_usd": 2998.500886817069,
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-26",
   "last_events_processed": "2026-12-24",
   "books": {
     "portfolio": {
@@ -206,32 +206,12 @@
   "peak_value_thb": 103287.07,
   "pending_reviews": [
     {
-      "id": "LLY-2026-11-23-4w",
-      "ticker": "LLY",
-      "entry_date": "2026-11-23",
-      "entry_price": 1345.1099853515625,
-      "due": "2026-12-21",
-      "horizon_weeks": 4,
-      "thesis": "",
-      "expected_outcome": ""
-    },
-    {
       "id": "LLY-2026-11-23-12w",
       "ticker": "LLY",
       "entry_date": "2026-11-23",
       "entry_price": 1345.1099853515625,
       "due": "2027-02-15",
       "horizon_weeks": 12,
-      "thesis": "",
-      "expected_outcome": ""
-    },
-    {
-      "id": "MSFT-2026-11-23-4w",
-      "ticker": "MSFT",
-      "entry_date": "2026-11-23",
-      "entry_price": 506.05999755859375,
-      "due": "2026-12-21",
-      "horizon_weeks": 4,
       "thesis": "",
       "expected_outcome": ""
     },
@@ -246,32 +226,12 @@
       "expected_outcome": ""
     },
     {
-      "id": "JPM-2026-11-23-4w",
-      "ticker": "JPM",
-      "entry_date": "2026-11-23",
-      "entry_price": 319.19000244140625,
-      "due": "2026-12-21",
-      "horizon_weeks": 4,
-      "thesis": "",
-      "expected_outcome": ""
-    },
-    {
       "id": "JPM-2026-11-23-12w",
       "ticker": "JPM",
       "entry_date": "2026-11-23",
       "entry_price": 319.19000244140625,
       "due": "2027-02-15",
       "horizon_weeks": 12,
-      "thesis": "",
-      "expected_outcome": ""
-    },
-    {
-      "id": "AMZN-2026-11-23-4w",
-      "ticker": "AMZN",
-      "entry_date": "2026-11-23",
-      "entry_price": 260.260009765625,
-      "due": "2026-12-21",
-      "horizon_weeks": 4,
       "thesis": "",
       "expected_outcome": ""
     },
@@ -286,32 +246,12 @@
       "expected_outcome": ""
     },
     {
-      "id": "GOOGL-2026-11-23-4w",
-      "ticker": "GOOGL",
-      "entry_date": "2026-11-23",
-      "entry_price": 284.2799987792969,
-      "due": "2026-12-21",
-      "horizon_weeks": 4,
-      "thesis": "",
-      "expected_outcome": ""
-    },
-    {
       "id": "GOOGL-2026-11-23-12w",
       "ticker": "GOOGL",
       "entry_date": "2026-11-23",
       "entry_price": 284.2799987792969,
       "due": "2027-02-15",
       "horizon_weeks": 12,
-      "thesis": "",
-      "expected_outcome": ""
-    },
-    {
-      "id": "MA-2026-11-23-4w",
-      "ticker": "MA",
-      "entry_date": "2026-11-23",
-      "entry_price": 631.2999877929688,
-      "due": "2026-12-21",
-      "horizon_weeks": 4,
       "thesis": "",
       "expected_outcome": ""
     },
@@ -330,7 +270,7 @@
     "2026-09": 0.6681,
     "2026-10": 3.1168,
     "2026-11": 2.0519,
-    "2026-12": 1.2884
+    "2026-12": 1.6298
   },
   "triggers_seen": [
     "big_move|NVDA|2026-11-20",
@@ -340,9 +280,96 @@
     "market_fear|^VIX|2026-11-20"
   ],
   "recent_triggers": [],
-  "api_spend_total": 7.1252,
-  "pending_orders": null,
-  "last_weekly_ok": "2026-12-19",
+  "api_spend_total": 7.4666,
+  "pending_orders": {
+    "decided": "2026-12-24",
+    "mode": "weekly",
+    "plan": {
+      "TSM": 0.0881006732932277,
+      "MSFT": 0.12390357256367203,
+      "GOOGL": 0.1286381342829752,
+      "AMZN": 0.12000329634001176,
+      "LLY": 0.13160821261178393,
+      "MA": 0.11046384753412017,
+      "JPM": 0.08240213570579942,
+      "ETN": 0.05584064022861878,
+      "VOO": 0.08
+    },
+    "changes": {
+      "VOO": 0.08
+    },
+    "targets": [
+      {
+        "ticker": "TSM",
+        "weight": 0.0881,
+        "about": "ผู้รับจ้างผลิตชิปขั้นสูงรายใหญ่ที่สุดของโลก",
+        "theme": "AI semiconductors"
+      },
+      {
+        "ticker": "MSFT",
+        "weight": 0.1239,
+        "about": "ซอฟต์แวร์องค์กรและคลาวด์ Azure",
+        "theme": "cloud & AI software"
+      },
+      {
+        "ticker": "GOOGL",
+        "weight": 0.1286,
+        "about": "เจ้าของ Google Search, YouTube และ Google Cloud",
+        "theme": "cloud & digital ads"
+      },
+      {
+        "ticker": "AMZN",
+        "weight": 0.12,
+        "about": "อีคอมเมิร์ซและคลาวด์ AWS",
+        "theme": "cloud & e-commerce"
+      },
+      {
+        "ticker": "LLY",
+        "weight": 0.1316,
+        "about": "บริษัทยาที่ผลิตยาลดน้ำหนักและยาเบาหวานกลุ่ม GLP-1",
+        "theme": "healthcare"
+      },
+      {
+        "ticker": "MA",
+        "weight": 0.1105,
+        "about": "เครือข่ายชำระเงินด้วยบัตร",
+        "theme": "payments"
+      },
+      {
+        "ticker": "JPM",
+        "weight": 0.0824,
+        "about": "ธนาคารที่ใหญ่ที่สุดในสหรัฐฯ",
+        "theme": "banking"
+      },
+      {
+        "ticker": "ETN",
+        "weight": 0.038,
+        "about": "อุปกรณ์ระบบไฟฟ้าสำหรับดาต้าเซ็นเตอร์และโครงข่ายไฟฟ้า",
+        "theme": "AI power infrastructure"
+      },
+      {
+        "ticker": "VOO",
+        "weight": 0.08,
+        "thesis": "ตลาดอยู่ในโหมด risk-on ซึ่งแนะนำเงินสด 0-10% แต่พอร์ตถือเงินสดราว 16% และเงินสดไม่ได้ดอกเบี้ย VOO เป็นวิธีใช้เงินสดที่ถูกที่สุด (ค่าธรรมเนียมกองทุน 0.03%) และไม่เพิ่มน้ำหนักธีม AI ที่ระดับรายตัว ทั้งยังลดส่วนต่างกับตัวชี้วัดที่พอร์ตแพ้อยู่ 3.3% โดยไม่ต้องเดาหุ้นรายตัว ราคาตอนนี้มี PE ย้อนหลัง 22.5 เท่า ซึ่งไม่ถูกแต่ก็ไม่สุดโต่ง",
+        "exit_condition": "ขายหรือลดเมื่อตลาดกลับเข้าโหมด risk-off (ดัชนีต่ำกว่าเส้น 200 วันชัดเจนและ VIX สูงกว่า 25) แล้วต้องเพิ่มเงินสดกลับไปที่ 15-30% หรือเมื่อเจอหุ้นรายตัวที่ผ่านการตรวจมูลค่าและมีเหตุผลชัดเจนกว่า",
+        "expected_outcome": "ภายใน 12 สัปดาห์ส่วนนี้ควรได้ผลตอบแทนเท่ากับ VOO (ส่วนต่างไม่เกิน 0.1%) และพอร์ตรวมควรแพ้ VOO น้อยกว่า -3.3% ในตอนนี้ ถ้าหลังใช้เงินสดแล้วพอร์ตยังแพ้ VOO มากขึ้น แปลว่าปัญหาอยู่ที่การเลือกหุ้น ไม่ใช่สัดส่วนเงินสด",
+        "theme": "broad market"
+      }
+    ],
+    "sells": [
+      {
+        "ticker": "ETN",
+        "reason": "ลดตามกฎความเสี่ยงที่ตั้งไว้เองในบทเรียนเดือน ธ.ค. ธีม AI (TSM, MSFT, GOOGL, AMZN, ETN) อยู่ที่ราว 51.6% ซึ่งเกิน 50% ติดกันหลายรอบ และการลดที่ตัดสินใจไว้เมื่อ 18 ธ.ค. ไม่ได้ถูกทำจริง จึงลด ETN จาก 5.6% เหลือ 3.8% เพราะแพงที่สุดในธีม (PE ล่วงหน้า 24-29 เท่า) และเคลื่อนไหวไปด้วยกันกับ TSM ถึง 0.77 ไม่ได้ลดเพราะ thesis เสีย",
+        "thesis_broken": false,
+        "evidence": [
+          "RISK block: theme AI รวมราว 51.6%",
+          "RISK block: correlated group TSM-ETN avg_corr 0.77"
+        ]
+      }
+    ],
+    "summary": "ลด ETN ลงเล็กน้อยให้ธีม AI ไม่เกิน 50% และนำเงินสดส่วนเกินราว 8% ไปซื้อ VOO เพราะตลาดกลับเป็น risk-on ซึ่งแนะนำเงินสดไม่เกิน 10%"
+  },
+  "last_weekly_ok": "2026-12-26",
   "outcome_refresh": null,
   "themes": {
     "NVDA": "AI semiconductors",
@@ -353,7 +380,8 @@
     "LLY": "healthcare",
     "MA": "payments",
     "JPM": "banking",
-    "ETN": "AI power infrastructure"
+    "ETN": "AI power infrastructure",
+    "VOO": "broad market"
   },
   "valuation_recheck": null,
   "last_monthly_review": "2026-12-11",
