@@ -647,5 +647,94 @@
       }
     ],
     "cost_usd": 0.3085
+  },
+  {
+    "date": "2026-12-28",
+    "mode": "execution",
+    "status": "executed",
+    "summary": "ซื้อขายตามแผนวันที่ 2026-12-24 ที่ราคาเปิด",
+    "trades": [
+      {
+        "date": "2026-12-28",
+        "ticker": "JPM",
+        "side": "sell",
+        "shares": 0.000664,
+        "price": 310.3699951171875,
+        "usd": 0.21,
+        "fee": 0.0005,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "LLY",
+        "side": "sell",
+        "shares": 0.000763,
+        "price": 1347.47998046875,
+        "usd": 1.03,
+        "fee": 0.0026,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "MA",
+        "side": "sell",
+        "shares": 0.001421,
+        "price": 684.5499877929688,
+        "usd": 0.97,
+        "fee": 0.0024,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "MSFT",
+        "side": "sell",
+        "shares": 0.002231,
+        "price": 465.9200134277344,
+        "usd": 1.04,
+        "fee": 0.0026,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "AMZN",
+        "side": "buy",
+        "shares": 0.003721,
+        "price": 272.1400146484375,
+        "usd": 1.02,
+        "fee": 0.0025,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "GOOGL",
+        "side": "buy",
+        "shares": 0.009673,
+        "price": 289.29998779296875,
+        "usd": 2.81,
+        "fee": 0.007,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "TSM",
+        "side": "buy",
+        "shares": 0.003141,
+        "price": 345.0,
+        "usd": 1.09,
+        "fee": 0.0027,
+        "fill": "open"
+      },
+      {
+        "date": "2026-12-28",
+        "ticker": "VOO",
+        "side": "buy",
+        "shares": 0.327885,
+        "price": 677.219970703125,
+        "usd": 222.61,
+        "fee": 0.5565,
+        "fill": "open"
+      }
+    ],
+    "skipped": []
   }
 ]
