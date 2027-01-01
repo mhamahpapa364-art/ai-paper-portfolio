@@ -1,0 +1,76 @@
+{
+ "updated_utc": "2027-01-01T21:15+00:00",
+ "fx": 34.09,
+ "quotes": {
+  "AMZN": {
+   "price": 270.02,
+   "chg_day": -0.0067,
+   "source": "finnhub"
+  },
+  "ETN": {
+   "price": 324.49,
+   "chg_day": -0.02008,
+   "source": "finnhub"
+  },
+  "GOOGL": {
+   "price": 281.25,
+   "chg_day": -0.00284,
+   "source": "finnhub"
+  },
+  "JPM": {
+   "price": 305.29,
+   "chg_day": -0.00951,
+   "source": "finnhub"
+  },
+  "LLY": {
+   "price": 1326.73,
+   "chg_day": -0.00935,
+   "source": "finnhub"
+  },
+  "MA": {
+   "price": 663.6,
+   "chg_day": -0.0191,
+   "source": "finnhub"
+  },
+  "MSFT": {
+   "price": 457.31,
+   "chg_day": -0.01052,
+   "source": "finnhub"
+  },
+  "NVDA": {
+   "price": 134.85,
+   "chg_day": -0.01332,
+   "source": "finnhub"
+  },
+  "TSM": {
+   "price": 339.09,
+   "chg_day": -0.00671,
+   "source": "finnhub"
+  },
+  "VOO": {
+   "price": 665.01,
+   "chg_day": -0.00872,
+   "source": "finnhub"
+  }
+ },
+ "books": {
+  "portfolio": {
+   "value_thb": 93137.65,
+   "return_thb": -0.06862,
+   "chg_day": -0.00901
+  },
+  "benchmark": {
+   "value_thb": 96368.46,
+   "return_thb": -0.03632,
+   "chg_day": -0.00872
+  },
+  "shadow": {
+   "value_thb": 91451.24,
+   "return_thb": -0.08549,
+   "chg_day": -0.00934
+  }
+ },
+ "missing": [],
+ "vs_benchmark": -0.0323,
+ "vs_shadow": 0.01687
+}
