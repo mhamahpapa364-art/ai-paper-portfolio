@@ -4,7 +4,7 @@
   "fx_inception": 33.349998474121094,
   "start_capital_thb": 100000,
   "start_capital_usd": 2998.500886817069,
-  "last_run": "2026-12-26",
+  "last_run": "2027-01-02",
   "last_events_processed": "2026-12-31",
   "books": {
     "portfolio": {
@@ -135,7 +135,8 @@
             "expected_outcome": "ภายใน 12 สัปดาห์ส่วนนี้ควรได้ผลตอบแทนเท่ากับ VOO (ส่วนต่างไม่เกิน 0.1%) และพอร์ตรวมควรแพ้ VOO น้อยกว่า -3.3% ในตอนนี้ ถ้าหลังใช้เงินสดแล้วพอร์ตยังแพ้ VOO มากขึ้น แปลว่าปัญหาอยู่ที่การเลือกหุ้น ไม่ใช่สัดส่วนเงินสด",
             "about": "",
             "updated": "2026-12-28"
-          }
+          },
+          "sector": "ETF:VOO"
         }
       }
     },
@@ -361,7 +362,8 @@
     "2026-09": 0.6681,
     "2026-10": 3.1168,
     "2026-11": 2.0519,
-    "2026-12": 1.6298
+    "2026-12": 1.6298,
+    "2027-01": 0.3732
   },
   "triggers_seen": [
     "big_move|GOOGL|2026-10-29",
@@ -371,9 +373,9 @@
     "big_move|NVDA|2026-11-20"
   ],
   "recent_triggers": [],
-  "api_spend_total": 7.4666,
+  "api_spend_total": 7.8398,
   "pending_orders": null,
-  "last_weekly_ok": "2026-12-26",
+  "last_weekly_ok": "2027-01-02",
   "outcome_refresh": null,
   "themes": {
     "NVDA": "AI semiconductors",
